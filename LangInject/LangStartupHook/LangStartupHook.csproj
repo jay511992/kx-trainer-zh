@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>KXTrainerV2.LangStartupHook</AssemblyName>
+    <PlatformTarget>x64</PlatformTarget>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Lib.Harmony" Version="2.3.3" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\LangSecrets.cs" Link="LangSecrets.cs" />
+    <Compile Include="..\LangSecrets.Generated.cs" Link="LangSecrets.Generated.cs" />
+    <Compile Include="..\LangAuth.cs" Link="LangAuth.cs" />
+    <Compile Include="..\LangCrypto.cs" Link="LangCrypto.cs" />
+    <Compile Include="..\LangExpiry.Generated.cs" Link="LangExpiry.Generated.cs" />
+  </ItemGroup>
+</Project>

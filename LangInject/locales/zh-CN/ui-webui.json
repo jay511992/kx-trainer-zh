@@ -1,0 +1,12 @@
+{
+  "Overwrite default config?": "覆盖默认配置？",
+  "A default config already exists. Do you want to overwrite it?": "默认配置已存在，是否覆盖？",
+  "The Microsoft Edge WebView2 Runtime is not installed.": "未安装 Microsoft Edge WebView2 运行时。",
+  "WebView2 environment pre-warm failed.": "WebView2 环境预热失败。",
+  "WebView2 warmup skipped because the runtime is not installed.": "未安装运行时，已跳过 WebView2 预热。",
+  "WebView2 initialization did not create a CoreWebView2 instance.": "WebView2 初始化未创建 CoreWebView2 实例。",
+  "Web UI assets missing": "Web UI 资源缺失",
+  "<h1>Web UI assets missing</h1>": "<h1>Web UI 资源缺失</h1>",
+  "<p>Expected <code>": "<p>期望路径 <code>",
+  "  <body style=\"font-family:Segoe UI,sans-serif;padding:20px;background:#111325;color:#e5ecf4\">": "  <body style=\"font-family:Segoe UI,sans-serif;padding:20px;background:#111325;color:#e5ecf4\">"
+}

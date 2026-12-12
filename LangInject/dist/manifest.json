@@ -1,0 +1,30 @@
+{
+  "version": "4.3.1",
+  "target_version": "4.3.1",
+  "mode": "web",
+  "shell_js": "main-shell-aleAq-qb.js",
+  "original_wwwroot_sha256": {
+    "assets/geist-cyrillic-ext-wght-normal-DjL33-gN.woff2": "2317fa4bb293c9c0b110e18315d529235c47a0ddd3338cea3d8c7955e927899e",
+    "assets/geist-cyrillic-wght-normal-BEAKL7Jp.woff2": "6894439694946a589d157ece003086960a6a4013d74a813dab7602efdb3d8c09",
+    "assets/geist-latin-ext-wght-normal-DC-KSUi6.woff2": "824f485b5d26e2f2da3c2b236132ece1bc8e4e43373452950bb0e40548b4313f",
+    "assets/geist-latin-wght-normal-BgDaEnEv.woff2": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+    "assets/geist-vietnamese-wght-normal-6IgcOCM7.woff2": "8fa40e5d248247735eb97a0bd593b8852440430600d6ba01364c31fe0abc1fe1",
+    "assets/main-shell-aleAq-qb.js": "2df407cb3e313a0bc3f0da87ba29cd952a3ed9bed3069d27e01f3424f8121a87",
+    "assets/main-shell-Cqvy8Sw7.css": "cf3eb1a6f04b05c0656708cfc6f5a9a958d339cb84c5b64871353526991a607d",
+    "main-shell.html": "db6d986d54c05e1f4dba7596900452f31dffa40fbcf506089f7d717029198c7c"
+  },
+  "files": [
+    "app/wwwroot/main-shell.html",
+    "app/wwwroot/assets/main-shell-aleAq-qb.kxj",
+    "app/wwwroot/assets/main-shell-Cqvy8Sw7.css",
+    "汉化说明.txt",
+    "汉化更新指南.md"
+  ],
+  "sha256": {
+    "app/wwwroot/main-shell.html": "d71d4bd71d5b5726e32fff12494ff7f7bd5da29e728ee5a8a7d2ed8dc2065d55",
+    "app/wwwroot/assets/main-shell-aleAq-qb.kxj": "037d484e56d6bd6c37eb4a467041b989c4020f4ad951d13508f685ef711cfac6",
+    "app/wwwroot/assets/main-shell-Cqvy8Sw7.css": "cf3eb1a6f04b05c0656708cfc6f5a9a958d339cb84c5b64871353526991a607d",
+    "汉化说明.txt": "54ac81c0615cf9b6533d7e8516e95419229a551302c1e38be1371e0529196ec4",
+    "汉化更新指南.md": "f9e58c0384f902574149496571a928549f79e0998ea421d3b9525bc0ba8836f1"
+  }
+}

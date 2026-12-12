@@ -1,0 +1,2260 @@
+{
+  "source": "I:\\GuildWars2\\kx汉化插件\\汉化插件4.3.1\\LangInject\\wwwroot\\assets\\main-shell-aleAq-qb.js",
+  "dictionaryName": "Z",
+  "dictionaryStart": 141441,
+  "dictionaryEnd": 149397,
+  "strings": [
+    {
+      "path": "nav.routing",
+      "text": "Maps",
+      "dynamic": false,
+      "translated": "地图",
+      "start": 141455,
+      "end": 141461,
+      "source": "`Maps`"
+    },
+    {
+      "path": "nav.teleports",
+      "text": "Teleports",
+      "dynamic": false,
+      "translated": "传送",
+      "start": 141472,
+      "end": 141483,
+      "source": "`Teleports`"
+    },
+    {
+      "path": "nav.mapMaking",
+      "text": "Map Making",
+      "dynamic": false,
+      "translated": "地图制作",
+      "start": 141494,
+      "end": 141506,
+      "source": "`Map Making`"
+    },
+    {
+      "path": "nav.cheats",
+      "text": "Cheats",
+      "dynamic": false,
+      "translated": "功能",
+      "start": 141514,
+      "end": 141522,
+      "source": "`Cheats`"
+    },
+    {
+      "path": "nav.system",
+      "text": "System",
+      "dynamic": false,
+      "translated": "系统",
+      "start": 141530,
+      "end": 141538,
+      "source": "`System`"
+    },
+    {
+      "path": "nav.hotkeys",
+      "text": "Hotkeys",
+      "dynamic": false,
+      "translated": "热键",
+      "start": 141547,
+      "end": 141556,
+      "source": "`Hotkeys`"
+    },
+    {
+      "path": "nav.settingsAbout",
+      "text": "Settings & About",
+      "dynamic": false,
+      "translated": "设置与关于",
+      "start": 141571,
+      "end": 141589,
+      "source": "`Settings & About`"
+    },
+    {
+      "path": "nav.debug",
+      "text": "Debug",
+      "dynamic": false,
+      "translated": "调试",
+      "start": 141596,
+      "end": 141603,
+      "source": "`Debug`"
+    },
+    {
+      "path": "shell.appTitle",
+      "text": "KX Trainer Pro",
+      "dynamic": false,
+      "translated": "KX 训练器 Pro_By:卡卡汉化",
+      "start": 141621,
+      "end": 141637,
+      "source": "`KX Trainer Pro`"
+    },
+    {
+      "path": "shell.overlayMode",
+      "text": "Overlay mode",
+      "dynamic": false,
+      "translated": "浮层模式",
+      "start": 141650,
+      "end": 141664,
+      "source": "`Overlay mode`"
+    },
+    {
+      "path": "shell.companionMode",
+      "text": "Companion mode",
+      "dynamic": false,
+      "translated": "伴侣模式",
+      "start": 141679,
+      "end": 141695,
+      "source": "`Companion mode`"
+    },
+    {
+      "path": "shell.alwaysOnTop",
+      "text": "Always on top",
+      "dynamic": false,
+      "translated": "窗口置顶",
+      "start": 141708,
+      "end": 141723,
+      "source": "`Always on top`"
+    },
+    {
+      "path": "shell.windowOpacity",
+      "text": "Window opacity",
+      "dynamic": false,
+      "translated": "窗口不透明度",
+      "start": 141738,
+      "end": 141754,
+      "source": "`Window opacity`"
+    },
+    {
+      "path": "shell.expand",
+      "text": "Expand",
+      "dynamic": false,
+      "translated": "展开",
+      "start": 141762,
+      "end": 141770,
+      "source": "`Expand`"
+    },
+    {
+      "path": "shell.miniMode",
+      "text": "Mini Mode",
+      "dynamic": false,
+      "translated": "迷你模式",
+      "start": 141780,
+      "end": 141791,
+      "source": "`Mini Mode`"
+    },
+    {
+      "path": "shell.activeProfile",
+      "text": "Active Profile",
+      "dynamic": false,
+      "translated": "当前配置档",
+      "start": 141806,
+      "end": 141822,
+      "source": "`Active Profile`"
+    },
+    {
+      "path": "shell.signedInAs",
+      "text": "Signed in as ${e}",
+      "dynamic": true,
+      "translated": null,
+      "start": 141834,
+      "end": 141856,
+      "source": "e=>`Signed in as ${e}`"
+    },
+    {
+      "path": "shell.profiles",
+      "text": "Profiles",
+      "dynamic": false,
+      "translated": "配置档",
+      "start": 141866,
+      "end": 141876,
+      "source": "`Profiles`"
+    },
+    {
+      "path": "shell.switchProfile",
+      "text": "Switch profile",
+      "dynamic": false,
+      "translated": null,
+      "start": 141891,
+      "end": 141907,
+      "source": "`Switch profile`"
+    },
+    {
+      "path": "shell.companionOnlyHint",
+      "text": "Available in Companion mode",
+      "dynamic": false,
+      "translated": null,
+      "start": 141926,
+      "end": 141955,
+      "source": "`Available in Companion mode`"
+    },
+    {
+      "path": "shell.companionOnlyDescription",
+      "text": "Map Making and other authoring tools live in the expanded window.",
+      "dynamic": false,
+      "translated": null,
+      "start": 141981,
+      "end": 142048,
+      "source": "`Map Making and other authoring tools live in the expanded window.`"
+    },
+    {
+      "path": "shell.expandToCompanion",
+      "text": "Expand to Companion",
+      "dynamic": false,
+      "translated": null,
+      "start": 142067,
+      "end": 142088,
+      "source": "`Expand to Companion`"
+    },
+    {
+      "path": "application.section",
+      "text": "Application",
+      "dynamic": false,
+      "translated": "应用",
+      "start": 142111,
+      "end": 142124,
+      "source": "`Application`"
+    },
+    {
+      "path": "application.suspendHotkeysCompact",
+      "text": "Suspend when GW2 inactive",
+      "dynamic": false,
+      "translated": "GW2 非活跃时暂停",
+      "start": 142147,
+      "end": 142174,
+      "source": "`Suspend when GW2 inactive`"
+    },
+    {
+      "path": "application.suspendHotkeysFull",
+      "text": "Suspend hotkeys when Guild Wars 2 is not active",
+      "dynamic": false,
+      "translated": "Guild Wars 2 非前台时暂停热键",
+      "start": 142194,
+      "end": 142243,
+      "source": "`Suspend hotkeys when Guild Wars 2 is not active`"
+    },
+    {
+      "path": "application.suspendHotkeysTooltip",
+      "text": "Hotkeys work only when GW2 is the active window.",
+      "dynamic": false,
+      "translated": null,
+      "start": 142266,
+      "end": 142316,
+      "source": "`Hotkeys work only when GW2 is the active window.`"
+    },
+    {
+      "path": "application.minimizeToTray",
+      "text": "Minimize to tray",
+      "dynamic": false,
+      "translated": "最小化到托盘",
+      "start": 142332,
+      "end": 142350,
+      "source": "`Minimize to tray`"
+    },
+    {
+      "path": "application.minimizeToTrayTooltip",
+      "text": "Minimize hides the app to the system tray.",
+      "dynamic": false,
+      "translated": null,
+      "start": 142373,
+      "end": 142417,
+      "source": "`Minimize hides the app to the system tray.`"
+    },
+    {
+      "path": "application.rememberWindowGeometry",
+      "text": "Remember window position",
+      "dynamic": false,
+      "translated": null,
+      "start": 142441,
+      "end": 142467,
+      "source": "`Remember window position`"
+    },
+    {
+      "path": "application.rememberWindowGeometryTooltip",
+      "text": "Restore window size, position, and companion/overlay mode on launch. Saves layout when you close the app. Other profile settings still require Save.",
+      "dynamic": false,
+      "translated": null,
+      "start": 142498,
+      "end": 142648,
+      "source": "`Restore window size, position, and companion/overlay mode on launch. Saves layout when you close the app. Other profile settings still require Save.`"
+    },
+    {
+      "path": "application.rememberWindowGeometryHint",
+      "text": "Saves layout when you close the app.",
+      "dynamic": false,
+      "translated": null,
+      "start": 142676,
+      "end": 142714,
+      "source": "`Saves layout when you close the app.`"
+    },
+    {
+      "path": "profiles.startup",
+      "text": "Startup",
+      "dynamic": false,
+      "translated": "启动",
+      "start": 142734,
+      "end": 142743,
+      "source": "`Startup`"
+    },
+    {
+      "path": "profiles.selectProfile",
+      "text": "Select profile",
+      "dynamic": false,
+      "translated": "选择配置档",
+      "start": 142758,
+      "end": 142774,
+      "source": "`Select profile`"
+    },
+    {
+      "path": "profiles.noProfiles",
+      "text": "No profiles",
+      "dynamic": false,
+      "translated": "无配置档",
+      "start": 142786,
+      "end": 142799,
+      "source": "`No profiles`"
+    },
+    {
+      "path": "profiles.builtIn",
+      "text": "built-in",
+      "dynamic": false,
+      "translated": null,
+      "start": 142808,
+      "end": 142818,
+      "source": "`built-in`"
+    },
+    {
+      "path": "profiles.new",
+      "text": "New",
+      "dynamic": false,
+      "translated": null,
+      "start": 142823,
+      "end": 142828,
+      "source": "`New`"
+    },
+    {
+      "path": "profiles.save",
+      "text": "Save",
+      "dynamic": false,
+      "translated": "保存",
+      "start": 142834,
+      "end": 142840,
+      "source": "`Save`"
+    },
+    {
+      "path": "profiles.reset",
+      "text": "Reset",
+      "dynamic": false,
+      "translated": "重置",
+      "start": 142847,
+      "end": 142854,
+      "source": "`Reset`"
+    },
+    {
+      "path": "profiles.create",
+      "text": "Create",
+      "dynamic": false,
+      "translated": "创建",
+      "start": 142862,
+      "end": 142870,
+      "source": "`Create`"
+    },
+    {
+      "path": "profiles.deleteProfileTitle",
+      "text": "Delete profile?",
+      "dynamic": false,
+      "translated": "删除配置档？",
+      "start": 142890,
+      "end": 142907,
+      "source": "`Delete profile?`"
+    },
+    {
+      "path": "profiles.deleteProfileDescription",
+      "text": "This will permanently delete \"${e}\".",
+      "dynamic": true,
+      "translated": null,
+      "start": 142933,
+      "end": 142974,
+      "source": "e=>`This will permanently delete \"${e}\".`"
+    },
+    {
+      "path": "profiles.resetProfileTitle",
+      "text": "Reset profile?",
+      "dynamic": false,
+      "translated": null,
+      "start": 142993,
+      "end": 143009,
+      "source": "`Reset profile?`"
+    },
+    {
+      "path": "profiles.resetProfileDescription",
+      "text": "Reset \"${e}\" to factory defaults? All settings will be restored and saved.",
+      "dynamic": true,
+      "translated": null,
+      "start": 143034,
+      "end": 143113,
+      "source": "e=>`Reset \"${e}\" to factory defaults? All settings will be restored and saved.`"
+    },
+    {
+      "path": "profiles.newProfileTitle",
+      "text": "New profile",
+      "dynamic": false,
+      "translated": "新建配置档",
+      "start": 143130,
+      "end": 143143,
+      "source": "`New profile`"
+    },
+    {
+      "path": "profiles.saveProfileTitle",
+      "text": "Save profile",
+      "dynamic": false,
+      "translated": "保存配置档",
+      "start": 143161,
+      "end": 143175,
+      "source": "`Save profile`"
+    },
+    {
+      "path": "profiles.openProfilesFolder",
+      "text": "Open profiles folder",
+      "dynamic": false,
+      "translated": "打开配置档文件夹",
+      "start": 143195,
+      "end": 143217,
+      "source": "`Open profiles folder`"
+    },
+    {
+      "path": "profiles.deleteProfile",
+      "text": "Delete profile",
+      "dynamic": false,
+      "translated": "删除配置档",
+      "start": 143232,
+      "end": 143248,
+      "source": "`Delete profile`"
+    },
+    {
+      "path": "profiles.resetProfile",
+      "text": "Reset profile",
+      "dynamic": false,
+      "translated": null,
+      "start": 143262,
+      "end": 143277,
+      "source": "`Reset profile`"
+    },
+    {
+      "path": "profiles.nameLabel",
+      "text": "Name",
+      "dynamic": false,
+      "translated": "名称",
+      "start": 143288,
+      "end": 143294,
+      "source": "`Name`"
+    },
+    {
+      "path": "hotkeys.action",
+      "text": "Action",
+      "dynamic": false,
+      "translated": "操作",
+      "start": 143312,
+      "end": 143320,
+      "source": "`Action`"
+    },
+    {
+      "path": "hotkeys.binding",
+      "text": "Binding",
+      "dynamic": false,
+      "translated": "绑定中",
+      "start": 143329,
+      "end": 143338,
+      "source": "`Binding`"
+    },
+    {
+      "path": "hotkeys.description",
+      "text": "Description",
+      "dynamic": false,
+      "translated": "描述",
+      "start": 143351,
+      "end": 143364,
+      "source": "`Description`"
+    },
+    {
+      "path": "hotkeys.unbound",
+      "text": "Unbound",
+      "dynamic": false,
+      "translated": "未绑定",
+      "start": 143373,
+      "end": 143382,
+      "source": "`Unbound`"
+    },
+    {
+      "path": "hotkeys.clickToBind",
+      "text": "Click to bind a hotkey",
+      "dynamic": false,
+      "translated": "点击绑定热键",
+      "start": 143395,
+      "end": 143419,
+      "source": "`Click to bind a hotkey`"
+    },
+    {
+      "path": "hotkeys.helpFull",
+      "text": "Click Binding. Press keys, then release to save. ESC cancels. Backspace or Delete clears.",
+      "dynamic": false,
+      "translated": null,
+      "start": 143429,
+      "end": 143520,
+      "source": "`Click Binding. Press keys, then release to save. ESC cancels. Backspace or Delete clears.`"
+    },
+    {
+      "path": "hotkeys.helpMini",
+      "text": "Tap Binding. Press keys to set. ESC cancels. Backspace or Delete clears.",
+      "dynamic": false,
+      "translated": null,
+      "start": 143530,
+      "end": 143604,
+      "source": "`Tap Binding. Press keys to set. ESC cancels. Backspace or Delete clears.`"
+    },
+    {
+      "path": "teleports.autoTeleportInterval",
+      "text": "Auto Teleport Interval",
+      "dynamic": false,
+      "translated": "自动传送间隔",
+      "start": 143638,
+      "end": 143662,
+      "source": "`Auto Teleport Interval`"
+    },
+    {
+      "path": "teleports.varyTiming",
+      "text": "Vary timing",
+      "dynamic": false,
+      "translated": "随机间隔",
+      "start": 143674,
+      "end": 143687,
+      "source": "`Vary timing`"
+    },
+    {
+      "path": "teleports.varyTimingTooltip",
+      "text": "Randomize each wait by ±15% so auto-teleport timing is less predictable.",
+      "dynamic": false,
+      "translated": null,
+      "start": 143706,
+      "end": 143780,
+      "source": "`Randomize each wait by ±15% so auto-teleport timing is less predictable.`"
+    },
+    {
+      "path": "teleports.backToPacks",
+      "text": "Back to Packs",
+      "dynamic": false,
+      "translated": null,
+      "start": 143793,
+      "end": 143808,
+      "source": "`Back to Packs`"
+    },
+    {
+      "path": "teleports.unload",
+      "text": "Unload",
+      "dynamic": false,
+      "translated": "卸载",
+      "start": 143816,
+      "end": 143824,
+      "source": "`Unload`"
+    },
+    {
+      "path": "teleports.selectPackEmpty",
+      "text": "Select a teleport pack to load points.",
+      "dynamic": false,
+      "translated": "选择传送包以加载传送点。",
+      "start": 143841,
+      "end": 143881,
+      "source": "`Select a teleport pack to load points.`"
+    },
+    {
+      "path": "teleports.packNoPoints",
+      "text": "This pack has no teleport points.",
+      "dynamic": false,
+      "translated": "此包没有传送点。",
+      "start": 143895,
+      "end": 143930,
+      "source": "`This pack has no teleport points.`"
+    },
+    {
+      "path": "teleports.teleport",
+      "text": "Teleport",
+      "dynamic": false,
+      "translated": "传送",
+      "start": 143940,
+      "end": 143950,
+      "source": "`Teleport`"
+    },
+    {
+      "path": "teleports.previous",
+      "text": "Previous",
+      "dynamic": false,
+      "translated": "上一个",
+      "start": 143960,
+      "end": 143970,
+      "source": "`Previous`"
+    },
+    {
+      "path": "teleports.next",
+      "text": "Next",
+      "dynamic": false,
+      "translated": "下一步",
+      "start": 143976,
+      "end": 143982,
+      "source": "`Next`"
+    },
+    {
+      "path": "teleports.loop",
+      "text": "Loop",
+      "dynamic": false,
+      "translated": "循环",
+      "start": 143988,
+      "end": 143994,
+      "source": "`Loop`"
+    },
+    {
+      "path": "teleports.shuffle",
+      "text": "Shuffle",
+      "dynamic": false,
+      "translated": "随机",
+      "start": 144003,
+      "end": 144012,
+      "source": "`Shuffle`"
+    },
+    {
+      "path": "teleports.forceTeleport",
+      "text": "Force Teleport",
+      "dynamic": false,
+      "translated": "强制传送",
+      "start": 144027,
+      "end": 144043,
+      "source": "`Force Teleport`"
+    },
+    {
+      "path": "teleports.forceTeleportTooltip",
+      "text": "Skip position checks. Teleports apply at once. Affects all teleport features (packs, Quick Spot, custom teleport, cursor teleport).",
+      "dynamic": false,
+      "translated": null,
+      "start": 144065,
+      "end": 144198,
+      "source": "`Skip position checks. Teleports apply at once. Affects all teleport features (packs, Quick Spot, custom teleport, cursor teleport).`"
+    },
+    {
+      "path": "teleports.forceTeleportOffWarning",
+      "text": "Force Teleport is off — teleports may not apply until you move.",
+      "dynamic": false,
+      "translated": null,
+      "start": 144223,
+      "end": 144288,
+      "source": "`Force Teleport is off — teleports may not apply until you move.`"
+    },
+    {
+      "path": "teleports.autoTeleport",
+      "text": "Auto Teleport",
+      "dynamic": false,
+      "translated": "自动传送",
+      "start": 144302,
+      "end": 144317,
+      "source": "`Auto Teleport`"
+    },
+    {
+      "path": "teleports.teleportToSelected",
+      "text": "Teleport to selected point",
+      "dynamic": false,
+      "translated": "传送到所选点",
+      "start": 144337,
+      "end": 144365,
+      "source": "`Teleport to selected point`"
+    },
+    {
+      "path": "teleports.previousPoint",
+      "text": "Previous point",
+      "dynamic": false,
+      "translated": "上一点",
+      "start": 144380,
+      "end": 144396,
+      "source": "`Previous point`"
+    },
+    {
+      "path": "teleports.nextPoint",
+      "text": "Next point",
+      "dynamic": false,
+      "translated": "下一点",
+      "start": 144407,
+      "end": 144419,
+      "source": "`Next point`"
+    },
+    {
+      "path": "teleports.autoTeleportTitle",
+      "text": "Auto teleport",
+      "dynamic": false,
+      "translated": "自动传送",
+      "start": 144438,
+      "end": 144453,
+      "source": "`Auto teleport`"
+    },
+    {
+      "path": "teleports.teleportPacks",
+      "text": "Teleport Packs",
+      "dynamic": false,
+      "translated": "传送包",
+      "start": 144468,
+      "end": 144484,
+      "source": "`Teleport Packs`"
+    },
+    {
+      "path": "teleports.refreshPacks",
+      "text": "Refresh teleport packs",
+      "dynamic": false,
+      "translated": "刷新传送包",
+      "start": 144498,
+      "end": 144522,
+      "source": "`Refresh teleport packs`"
+    },
+    {
+      "path": "teleports.syncingMaps",
+      "text": "Syncing official maps…",
+      "dynamic": false,
+      "translated": null,
+      "start": 144535,
+      "end": 144559,
+      "source": "`Syncing official maps…`"
+    },
+    {
+      "path": "teleports.syncOfficialMaps",
+      "text": "Sync official maps",
+      "dynamic": false,
+      "translated": null,
+      "start": 144577,
+      "end": 144597,
+      "source": "`Sync official maps`"
+    },
+    {
+      "path": "teleports.resyncOfficialMaps",
+      "text": "Re-sync official maps",
+      "dynamic": false,
+      "translated": null,
+      "start": 144617,
+      "end": 144640,
+      "source": "`Re-sync official maps`"
+    },
+    {
+      "path": "teleports.mapSource",
+      "text": "Map source (kxtools/kx-maps)",
+      "dynamic": false,
+      "translated": "地图来源 (kxtools/kx-maps)",
+      "start": 144651,
+      "end": 144681,
+      "source": "`Map source (kxtools/kx-maps)`"
+    },
+    {
+      "path": "teleports.filterPacks",
+      "text": "Filter packs...",
+      "dynamic": false,
+      "translated": "筛选传送包...",
+      "start": 144694,
+      "end": 144711,
+      "source": "`Filter packs...`"
+    },
+    {
+      "path": "teleports.findPacksForMap",
+      "text": "Find packs for current map",
+      "dynamic": false,
+      "translated": "查找当前地图传送包",
+      "start": 144728,
+      "end": 144756,
+      "source": "`Find packs for current map`"
+    },
+    {
+      "path": "teleports.clearSearch",
+      "text": "Clear search",
+      "dynamic": false,
+      "translated": "清除搜索",
+      "start": 144769,
+      "end": 144783,
+      "source": "`Clear search`"
+    },
+    {
+      "path": "teleports.previousMatch",
+      "text": "Previous match",
+      "dynamic": false,
+      "translated": "上一匹配",
+      "start": 144798,
+      "end": 144814,
+      "source": "`Previous match`"
+    },
+    {
+      "path": "teleports.nextMatch",
+      "text": "Next match",
+      "dynamic": false,
+      "translated": "下一匹配",
+      "start": 144825,
+      "end": 144837,
+      "source": "`Next match`"
+    },
+    {
+      "path": "teleports.inGameMap",
+      "text": "In-Game: ${e}",
+      "dynamic": true,
+      "translated": null,
+      "start": 144848,
+      "end": 144866,
+      "source": "e=>`In-Game: ${e}`"
+    },
+    {
+      "path": "teleports.noPackLoaded",
+      "text": "No pack loaded",
+      "dynamic": false,
+      "translated": "未加载传送包",
+      "start": 144880,
+      "end": 144896,
+      "source": "`No pack loaded`"
+    },
+    {
+      "path": "teleports.selectPackFirst",
+      "text": "Select a teleport pack first",
+      "dynamic": false,
+      "translated": "请先选择传送包",
+      "start": 144913,
+      "end": 144943,
+      "source": "`Select a teleport pack first`"
+    },
+    {
+      "path": "teleports.noActivePack",
+      "text": "No active pack",
+      "dynamic": false,
+      "translated": "无活动传送包",
+      "start": 144957,
+      "end": 144973,
+      "source": "`No active pack`"
+    },
+    {
+      "path": "teleports.viewPoints",
+      "text": "View points",
+      "dynamic": false,
+      "translated": null,
+      "start": 144985,
+      "end": 144998,
+      "source": "`View points`"
+    },
+    {
+      "path": "teleports.loopOrder",
+      "text": "Loop teleport order",
+      "dynamic": false,
+      "translated": "循环传送顺序",
+      "start": 145009,
+      "end": 145030,
+      "source": "`Loop teleport order`"
+    },
+    {
+      "path": "teleports.shuffleOrder",
+      "text": "Shuffle teleport order",
+      "dynamic": false,
+      "translated": "随机传送顺序",
+      "start": 145044,
+      "end": 145068,
+      "source": "`Shuffle teleport order`"
+    },
+    {
+      "path": "teleports.auto",
+      "text": "Auto",
+      "dynamic": false,
+      "translated": "自动",
+      "start": 145074,
+      "end": 145080,
+      "source": "`Auto`"
+    },
+    {
+      "path": "teleports.interval",
+      "text": "Interval",
+      "dynamic": false,
+      "translated": "间隔",
+      "start": 145090,
+      "end": 145100,
+      "source": "`Interval`"
+    },
+    {
+      "path": "teleports.noFileLoaded",
+      "text": "No file loaded",
+      "dynamic": false,
+      "translated": "未加载文件",
+      "start": 145114,
+      "end": 145130,
+      "source": "`No file loaded`"
+    },
+    {
+      "path": "teleports.selectPoint",
+      "text": "Select a point",
+      "dynamic": false,
+      "translated": null,
+      "start": 145143,
+      "end": 145159,
+      "source": "`Select a point`"
+    },
+    {
+      "path": "teleports.mapLoadFileToCheck",
+      "text": "Map: Load a file to check.",
+      "dynamic": false,
+      "translated": null,
+      "start": 145179,
+      "end": 145207,
+      "source": "`Map: Load a file to check.`"
+    },
+    {
+      "path": "teleports.officialMapsNotUpdated",
+      "text": "Official maps not updated",
+      "dynamic": false,
+      "translated": null,
+      "start": 145231,
+      "end": 145258,
+      "source": "`Official maps not updated`"
+    },
+    {
+      "path": "teleports.officialMapsUpToDate",
+      "text": "Official maps up to date",
+      "dynamic": false,
+      "translated": null,
+      "start": 145280,
+      "end": 145306,
+      "source": "`Official maps up to date`"
+    },
+    {
+      "path": "teleports.officialMapsSyncFailed",
+      "text": "Official maps sync failed",
+      "dynamic": false,
+      "translated": null,
+      "start": 145330,
+      "end": 145357,
+      "source": "`Official maps sync failed`"
+    },
+    {
+      "path": "teleports.officialMapsSaved",
+      "text": "Official maps saved",
+      "dynamic": false,
+      "translated": null,
+      "start": 145376,
+      "end": 145397,
+      "source": "`Official maps saved`"
+    },
+    {
+      "path": "teleports.mapsUpToDate",
+      "text": "Maps up to date",
+      "dynamic": false,
+      "translated": null,
+      "start": 145411,
+      "end": 145428,
+      "source": "`Maps up to date`"
+    },
+    {
+      "path": "teleports.syncing",
+      "text": "Syncing…",
+      "dynamic": false,
+      "translated": null,
+      "start": 145437,
+      "end": 145447,
+      "source": "`Syncing…`"
+    },
+    {
+      "path": "teleports.retry",
+      "text": "Retry",
+      "dynamic": false,
+      "translated": "重试",
+      "start": 145454,
+      "end": 145461,
+      "source": "`Retry`"
+    },
+    {
+      "path": "teleports.sync",
+      "text": "Sync",
+      "dynamic": false,
+      "translated": "同步",
+      "start": 145467,
+      "end": 145473,
+      "source": "`Sync`"
+    },
+    {
+      "path": "teleports.unknownMap",
+      "text": "Unknown map",
+      "dynamic": false,
+      "translated": null,
+      "start": 145485,
+      "end": 145498,
+      "source": "`Unknown map`"
+    },
+    {
+      "path": "teleports.loadingMapNames",
+      "text": "Loading map names…",
+      "dynamic": false,
+      "translated": null,
+      "start": 145515,
+      "end": 145535,
+      "source": "`Loading map names…`"
+    },
+    {
+      "path": "teleports.waitingForGame",
+      "text": "Waiting for game…",
+      "dynamic": false,
+      "translated": null,
+      "start": 145551,
+      "end": 145570,
+      "source": "`Waiting for game…`"
+    },
+    {
+      "path": "teleports.errorReadingMap",
+      "text": "Error reading map",
+      "dynamic": false,
+      "translated": null,
+      "start": 145587,
+      "end": 145606,
+      "source": "`Error reading map`"
+    },
+    {
+      "path": "miniMode.routeSettings",
+      "text": "Route settings",
+      "dynamic": false,
+      "translated": "路线设置",
+      "start": 145632,
+      "end": 145648,
+      "source": "`Route settings`"
+    },
+    {
+      "path": "miniMode.autoTeleportSettings",
+      "text": "Auto teleport settings",
+      "dynamic": false,
+      "translated": "自动传送设置",
+      "start": 145670,
+      "end": 145694,
+      "source": "`Auto teleport settings`"
+    },
+    {
+      "path": "miniMode.varyAutoTiming",
+      "text": "Vary auto timing (±15%)",
+      "dynamic": false,
+      "translated": null,
+      "start": 145710,
+      "end": 145735,
+      "source": "`Vary auto timing (±15%)`"
+    },
+    {
+      "path": "mapMaking.myMaps",
+      "text": "My Maps",
+      "dynamic": false,
+      "translated": "我的地图",
+      "start": 145755,
+      "end": 145764,
+      "source": "`My Maps`"
+    },
+    {
+      "path": "mapMaking.createMap",
+      "text": "Create map",
+      "dynamic": false,
+      "translated": "创建地图",
+      "start": 145775,
+      "end": 145787,
+      "source": "`Create map`"
+    },
+    {
+      "path": "mapMaking.newMap",
+      "text": "New Map",
+      "dynamic": false,
+      "translated": "新建地图",
+      "start": 145795,
+      "end": 145804,
+      "source": "`New Map`"
+    },
+    {
+      "path": "mapMaking.openMapsFolder",
+      "text": "Open maps folder",
+      "dynamic": false,
+      "translated": "打开地图文件夹",
+      "start": 145820,
+      "end": 145838,
+      "source": "`Open maps folder`"
+    },
+    {
+      "path": "mapMaking.refreshMaps",
+      "text": "Refresh maps",
+      "dynamic": false,
+      "translated": "刷新地图",
+      "start": 145851,
+      "end": 145865,
+      "source": "`Refresh maps`"
+    },
+    {
+      "path": "mapMaking.deleteMap",
+      "text": "Delete map",
+      "dynamic": false,
+      "translated": "删除地图",
+      "start": 145876,
+      "end": 145888,
+      "source": "`Delete map`"
+    },
+    {
+      "path": "mapMaking.tryMapStudio",
+      "text": "Also try KX Map Studio",
+      "dynamic": false,
+      "translated": "也可试试 KX 地图 Studio",
+      "start": 145902,
+      "end": 145926,
+      "source": "`Also try KX Map Studio`"
+    },
+    {
+      "path": "mapMaking.addMyPosition",
+      "text": "+ Add My Position",
+      "dynamic": false,
+      "translated": "+ 添加当前位置",
+      "start": 145941,
+      "end": 145960,
+      "source": "`+ Add My Position`"
+    },
+    {
+      "path": "mapMaking.addPointAtPosition",
+      "text": "Add a new point at your current in-game position",
+      "dynamic": false,
+      "translated": "在当前游戏位置添加新传送点",
+      "start": 145980,
+      "end": 146030,
+      "source": "`Add a new point at your current in-game position`"
+    },
+    {
+      "path": "mapMaking.teleport",
+      "text": "Teleport",
+      "dynamic": false,
+      "translated": "传送",
+      "start": 146040,
+      "end": 146050,
+      "source": "`Teleport`"
+    },
+    {
+      "path": "mapMaking.teleportToSelected",
+      "text": "Teleport to the selected point",
+      "dynamic": false,
+      "translated": "传送到所选传送点",
+      "start": 146070,
+      "end": 146102,
+      "source": "`Teleport to the selected point`"
+    },
+    {
+      "path": "mapMaking.rename",
+      "text": "Rename",
+      "dynamic": false,
+      "translated": "重命名",
+      "start": 146110,
+      "end": 146118,
+      "source": "`Rename`"
+    },
+    {
+      "path": "mapMaking.renameSelected",
+      "text": "Rename the selected point",
+      "dynamic": false,
+      "translated": "重命名所选传送点",
+      "start": 146134,
+      "end": 146161,
+      "source": "`Rename the selected point`"
+    },
+    {
+      "path": "mapMaking.moveUp",
+      "text": "Move selected point up",
+      "dynamic": false,
+      "translated": "上移所选传送点",
+      "start": 146169,
+      "end": 146193,
+      "source": "`Move selected point up`"
+    },
+    {
+      "path": "mapMaking.moveDown",
+      "text": "Move selected point down",
+      "dynamic": false,
+      "translated": "下移所选传送点",
+      "start": 146203,
+      "end": 146229,
+      "source": "`Move selected point down`"
+    },
+    {
+      "path": "mapMaking.updatePosition",
+      "text": "Update Position",
+      "dynamic": false,
+      "translated": null,
+      "start": 146245,
+      "end": 146262,
+      "source": "`Update Position`"
+    },
+    {
+      "path": "mapMaking.updateToCurrent",
+      "text": "Set the selected point to your current in-game position",
+      "dynamic": false,
+      "translated": "将所选传送点设为当前游戏位置",
+      "start": 146279,
+      "end": 146336,
+      "source": "`Set the selected point to your current in-game position`"
+    },
+    {
+      "path": "mapMaking.deletePoint",
+      "text": "Delete the selected point",
+      "dynamic": false,
+      "translated": "删除所选传送点",
+      "start": 146349,
+      "end": 146376,
+      "source": "`Delete the selected point`"
+    },
+    {
+      "path": "mapMaking.pointsInMap",
+      "text": "Points in This Map",
+      "dynamic": false,
+      "translated": "本地图传送点",
+      "start": 146389,
+      "end": 146409,
+      "source": "`Points in This Map`"
+    },
+    {
+      "path": "mapMaking.helpLine1",
+      "text": "Double-click a row to teleport there.",
+      "dynamic": false,
+      "translated": null,
+      "start": 146420,
+      "end": 146459,
+      "source": "`Double-click a row to teleport there.`"
+    },
+    {
+      "path": "mapMaking.helpLine2",
+      "text": "Use hotkeys or right-click for more.",
+      "dynamic": false,
+      "translated": null,
+      "start": 146470,
+      "end": 146508,
+      "source": "`Use hotkeys or right-click for more.`"
+    },
+    {
+      "path": "mapMaking.noPointsYet",
+      "text": "No points yet. Click Add My Position while standing in-game.",
+      "dynamic": false,
+      "translated": "暂无传送点。站在游戏内点击“添加当前位置”。",
+      "start": 146521,
+      "end": 146583,
+      "source": "`No points yet. Click Add My Position while standing in-game.`"
+    },
+    {
+      "path": "mapMaking.selectMapFirst",
+      "text": "Select a map, then click Add My Position.",
+      "dynamic": false,
+      "translated": "选择地图后，点击“添加当前位置”。",
+      "start": 146599,
+      "end": 146642,
+      "source": "`Select a map, then click Add My Position.`"
+    },
+    {
+      "path": "mapMaking.deleteMapTitle",
+      "text": "Delete map?",
+      "dynamic": false,
+      "translated": "删除地图？",
+      "start": 146658,
+      "end": 146671,
+      "source": "`Delete map?`"
+    },
+    {
+      "path": "mapMaking.deleteMapDescription",
+      "text": "This will permanently delete \"${e}\". This action cannot be undone.",
+      "dynamic": true,
+      "translated": null,
+      "start": 146693,
+      "end": 146764,
+      "source": "e=>`This will permanently delete \"${e}\". This action cannot be undone.`"
+    },
+    {
+      "path": "mapMaking.newMapTitle",
+      "text": "New Map",
+      "dynamic": false,
+      "translated": "新建地图",
+      "start": 146777,
+      "end": 146786,
+      "source": "`New Map`"
+    },
+    {
+      "path": "mapMaking.mapNameLabel",
+      "text": "Map name",
+      "dynamic": false,
+      "translated": "地图名称",
+      "start": 146800,
+      "end": 146810,
+      "source": "`Map name`"
+    },
+    {
+      "path": "mapMaking.renamePointTitle",
+      "text": "Rename Point",
+      "dynamic": false,
+      "translated": "重命名传送点",
+      "start": 146828,
+      "end": 146842,
+      "source": "`Rename Point`"
+    },
+    {
+      "path": "mapMaking.pointNameLabel",
+      "text": "Point name",
+      "dynamic": false,
+      "translated": "传送点名称",
+      "start": 146858,
+      "end": 146870,
+      "source": "`Point name`"
+    },
+    {
+      "path": "mapMaking.deleteRow",
+      "text": "Delete row",
+      "dynamic": false,
+      "translated": "删除行",
+      "start": 146881,
+      "end": 146893,
+      "source": "`Delete row`"
+    },
+    {
+      "path": "mapMaking.renameFileTitle",
+      "text": "Rename File",
+      "dynamic": false,
+      "translated": null,
+      "start": 146910,
+      "end": 146923,
+      "source": "`Rename File`"
+    },
+    {
+      "path": "mapMaking.renameFolderTitle",
+      "text": "Rename Folder",
+      "dynamic": false,
+      "translated": null,
+      "start": 146942,
+      "end": 146957,
+      "source": "`Rename Folder`"
+    },
+    {
+      "path": "mapMaking.newNameLabel",
+      "text": "New name",
+      "dynamic": false,
+      "translated": null,
+      "start": 146971,
+      "end": 146981,
+      "source": "`New name`"
+    },
+    {
+      "path": "cheats.quickSpot",
+      "text": "Quick Spot",
+      "dynamic": false,
+      "translated": "快捷标点",
+      "start": 147001,
+      "end": 147013,
+      "source": "`Quick Spot`"
+    },
+    {
+      "path": "cheats.current",
+      "text": "Current",
+      "dynamic": false,
+      "translated": "当前",
+      "start": 147022,
+      "end": 147031,
+      "source": "`Current`"
+    },
+    {
+      "path": "cheats.saved",
+      "text": "Saved",
+      "dynamic": false,
+      "translated": "已保存",
+      "start": 147038,
+      "end": 147045,
+      "source": "`Saved`"
+    },
+    {
+      "path": "cheats.noSpotSaved",
+      "text": "No spot saved",
+      "dynamic": false,
+      "translated": "未保存快捷标点",
+      "start": 147058,
+      "end": 147073,
+      "source": "`No spot saved`"
+    },
+    {
+      "path": "cheats.saveHere",
+      "text": "Save Here",
+      "dynamic": false,
+      "translated": null,
+      "start": 147083,
+      "end": 147094,
+      "source": "`Save Here`"
+    },
+    {
+      "path": "cheats.teleport",
+      "text": "Teleport",
+      "dynamic": false,
+      "translated": "传送",
+      "start": 147104,
+      "end": 147114,
+      "source": "`Teleport`"
+    },
+    {
+      "path": "cheats.clear",
+      "text": "Clear",
+      "dynamic": false,
+      "translated": "清除",
+      "start": 147121,
+      "end": 147128,
+      "source": "`Clear`"
+    },
+    {
+      "path": "cheats.copySpot",
+      "text": "Copy",
+      "dynamic": false,
+      "translated": "复制",
+      "start": 147138,
+      "end": 147144,
+      "source": "`Copy`"
+    },
+    {
+      "path": "cheats.copySpotHint",
+      "text": "Copy the saved spot to the clipboard (share it with other accounts)",
+      "dynamic": false,
+      "translated": null,
+      "start": 147158,
+      "end": 147227,
+      "source": "`Copy the saved spot to the clipboard (share it with other accounts)`"
+    },
+    {
+      "path": "cheats.pasteSpot",
+      "text": "Paste",
+      "dynamic": false,
+      "translated": "粘贴",
+      "start": 147238,
+      "end": 147245,
+      "source": "`Paste`"
+    },
+    {
+      "path": "cheats.pasteSpotHint",
+      "text": "Set the saved spot from the clipboard",
+      "dynamic": false,
+      "translated": null,
+      "start": 147260,
+      "end": 147299,
+      "source": "`Set the saved spot from the clipboard`"
+    },
+    {
+      "path": "cheats.enterCoordinates",
+      "text": "Enter Coordinates",
+      "dynamic": false,
+      "translated": "输入坐标",
+      "start": 147317,
+      "end": 147336,
+      "source": "`Enter Coordinates`"
+    },
+    {
+      "path": "cheats.useCurrentPosition",
+      "text": "Use current position",
+      "dynamic": false,
+      "translated": "使用当前位置",
+      "start": 147356,
+      "end": 147378,
+      "source": "`Use current position`"
+    },
+    {
+      "path": "cheats.speedMovement",
+      "text": "Speed & Movement",
+      "dynamic": false,
+      "translated": "速度与移动",
+      "start": 147393,
+      "end": 147411,
+      "source": "`Speed & Movement`"
+    },
+    {
+      "path": "cheats.enableSprint",
+      "text": "Enable Sprint",
+      "dynamic": false,
+      "translated": "启用冲刺",
+      "start": 147425,
+      "end": 147440,
+      "source": "`Enable Sprint`"
+    },
+    {
+      "path": "cheats.sprintMode",
+      "text": "Sprint Mode",
+      "dynamic": false,
+      "translated": "冲刺模式",
+      "start": 147452,
+      "end": 147465,
+      "source": "`Sprint Mode`"
+    },
+    {
+      "path": "cheats.legit",
+      "text": "Legit",
+      "dynamic": false,
+      "translated": "保守",
+      "start": 147472,
+      "end": 147479,
+      "source": "`Legit`"
+    },
+    {
+      "path": "cheats.normal",
+      "text": "Normal",
+      "dynamic": false,
+      "translated": "普通",
+      "start": 147487,
+      "end": 147495,
+      "source": "`Normal`"
+    },
+    {
+      "path": "cheats.sprintSpeed",
+      "text": "Sprint Speed",
+      "dynamic": false,
+      "translated": "冲刺速度",
+      "start": 147508,
+      "end": 147522,
+      "source": "`Sprint Speed`"
+    },
+    {
+      "path": "cheats.superSprintSpeed",
+      "text": "Super Sprint Speed",
+      "dynamic": false,
+      "translated": "超级冲刺速度",
+      "start": 147540,
+      "end": 147560,
+      "source": "`Super Sprint Speed`"
+    },
+    {
+      "path": "cheats.flySpeed",
+      "text": "Fly Speed",
+      "dynamic": false,
+      "translated": "飞行速度",
+      "start": 147570,
+      "end": 147581,
+      "source": "`Fly Speed`"
+    },
+    {
+      "path": "cheats.abilitiesPhysics",
+      "text": "Abilities & Physics",
+      "dynamic": false,
+      "translated": "技能与物理",
+      "start": 147599,
+      "end": 147620,
+      "source": "`Abilities & Physics`"
+    },
+    {
+      "path": "cheats.invisibility",
+      "text": "Invisibility",
+      "dynamic": false,
+      "translated": "隐身",
+      "start": 147634,
+      "end": 147648,
+      "source": "`Invisibility`"
+    },
+    {
+      "path": "cheats.invisibilityLevel",
+      "text": "Invisibility Level",
+      "dynamic": false,
+      "translated": null,
+      "start": 147667,
+      "end": 147687,
+      "source": "`Invisibility Level`"
+    },
+    {
+      "path": "cheats.climbWalls",
+      "text": "Climb Walls",
+      "dynamic": false,
+      "translated": "爬墙",
+      "start": 147699,
+      "end": 147712,
+      "source": "`Climb Walls`"
+    },
+    {
+      "path": "cheats.climbAngle",
+      "text": "Climb Angle",
+      "dynamic": false,
+      "translated": "爬墙角度",
+      "start": 147724,
+      "end": 147737,
+      "source": "`Climb Angle`"
+    },
+    {
+      "path": "cheats.airWalk",
+      "text": "Air Walk",
+      "dynamic": false,
+      "translated": "空中行走",
+      "start": 147746,
+      "end": 147756,
+      "source": "`Air Walk`"
+    },
+    {
+      "path": "cheats.airWalkMode",
+      "text": "Air Walk Mode",
+      "dynamic": false,
+      "translated": "空中行走模式",
+      "start": 147769,
+      "end": 147784,
+      "source": "`Air Walk Mode`"
+    },
+    {
+      "path": "cheats.fall",
+      "text": "Fall",
+      "dynamic": false,
+      "translated": "坠落",
+      "start": 147790,
+      "end": 147796,
+      "source": "`Fall`"
+    },
+    {
+      "path": "cheats.playerState",
+      "text": "Player State",
+      "dynamic": false,
+      "translated": "玩家状态",
+      "start": 147809,
+      "end": 147823,
+      "source": "`Player State`"
+    },
+    {
+      "path": "cheats.off",
+      "text": "Off",
+      "dynamic": false,
+      "translated": "关",
+      "start": 147828,
+      "end": 147833,
+      "source": "`Off`"
+    },
+    {
+      "path": "cheats.airSwim",
+      "text": "Air Swim",
+      "dynamic": false,
+      "translated": "空中游泳",
+      "start": 147842,
+      "end": 147852,
+      "source": "`Air Swim`"
+    },
+    {
+      "path": "cheats.infJump",
+      "text": "Inf Jump",
+      "dynamic": false,
+      "translated": "无限跳跃",
+      "start": 147861,
+      "end": 147871,
+      "source": "`Inf Jump`"
+    },
+    {
+      "path": "cheats.worldEnvironment",
+      "text": "World & Environment",
+      "dynamic": false,
+      "translated": "世界与环境",
+      "start": 147889,
+      "end": 147910,
+      "source": "`World & Environment`"
+    },
+    {
+      "path": "cheats.noFog",
+      "text": "No Fog",
+      "dynamic": false,
+      "translated": "无雾",
+      "start": 147917,
+      "end": 147925,
+      "source": "`No Fog`"
+    },
+    {
+      "path": "cheats.noClipWorld",
+      "text": "NoClip (World)",
+      "dynamic": false,
+      "translated": "穿模（世界）",
+      "start": 147938,
+      "end": 147954,
+      "source": "`NoClip (World)`"
+    },
+    {
+      "path": "cheats.noClipObjects",
+      "text": "NoClip (Objects)",
+      "dynamic": false,
+      "translated": "穿模（物体）",
+      "start": 147969,
+      "end": 147987,
+      "source": "`NoClip (Objects)`"
+    },
+    {
+      "path": "cheats.betterMovement",
+      "text": "Better Movement",
+      "dynamic": false,
+      "translated": "增强移动",
+      "start": 148003,
+      "end": 148020,
+      "source": "`Better Movement`"
+    },
+    {
+      "path": "cheats.esp",
+      "text": "ESP",
+      "dynamic": false,
+      "translated": null,
+      "start": 148025,
+      "end": 148030,
+      "source": "`ESP`"
+    },
+    {
+      "path": "cheats.enableEsp",
+      "text": "Enable ESP",
+      "dynamic": false,
+      "translated": null,
+      "start": 148041,
+      "end": 148053,
+      "source": "`Enable ESP`"
+    },
+    {
+      "path": "about.about",
+      "text": "About",
+      "dynamic": false,
+      "translated": "关于",
+      "start": 148068,
+      "end": 148075,
+      "source": "`About`"
+    },
+    {
+      "path": "about.version",
+      "text": "Version ${e}",
+      "dynamic": true,
+      "translated": null,
+      "start": 148084,
+      "end": 148101,
+      "source": "e=>`Version ${e}`"
+    },
+    {
+      "path": "about.teleportNotice",
+      "text": "Teleport Notice",
+      "dynamic": false,
+      "translated": "传送提示",
+      "start": 148117,
+      "end": 148134,
+      "source": "`Teleport Notice`"
+    },
+    {
+      "path": "about.notices",
+      "text": "Notices",
+      "dynamic": false,
+      "translated": null,
+      "start": 148143,
+      "end": 148152,
+      "source": "`Notices`"
+    },
+    {
+      "path": "about.disclaimerTitle",
+      "text": "Disclaimer",
+      "dynamic": false,
+      "translated": null,
+      "start": 148169,
+      "end": 148181,
+      "source": "`Disclaimer`"
+    },
+    {
+      "path": "about.disclaimer",
+      "text": "Use at your own risk. KX-Tools is not responsible for actions taken against your account by the game publisher.",
+      "dynamic": false,
+      "translated": null,
+      "start": 148193,
+      "end": 148306,
+      "source": "`Use at your own risk. KX-Tools is not responsible for actions taken against your account by the game publisher.`"
+    },
+    {
+      "path": "about.links",
+      "text": "Links",
+      "dynamic": false,
+      "translated": null,
+      "start": 148313,
+      "end": 148320,
+      "source": "`Links`"
+    },
+    {
+      "path": "about.support",
+      "text": "Support",
+      "dynamic": false,
+      "translated": null,
+      "start": 148329,
+      "end": 148338,
+      "source": "`Support`"
+    },
+    {
+      "path": "about.joinDiscord",
+      "text": "Join Discord",
+      "dynamic": false,
+      "translated": "加入 Discord",
+      "start": 148351,
+      "end": 148365,
+      "source": "`Join Discord`"
+    },
+    {
+      "path": "about.visitWebsite",
+      "text": "Visit KX Trainer Pro Website",
+      "dynamic": false,
+      "translated": "访问 KX Trainer Pro 网站",
+      "start": 148379,
+      "end": 148409,
+      "source": "`Visit KX Trainer Pro Website`"
+    },
+    {
+      "path": "about.openLogsFolder",
+      "text": "Open log file",
+      "dynamic": false,
+      "translated": null,
+      "start": 148425,
+      "end": 148440,
+      "source": "`Open log file`"
+    },
+    {
+      "path": "about.openLogsFolderTooltip",
+      "text": "Opens the logs folder next to the app and selects today's log file. Logs may include your username and hardware ID. Attach the file when reporting bugs on Discord.",
+      "dynamic": false,
+      "translated": null,
+      "start": 148463,
+      "end": 148628,
+      "source": "`Opens the logs folder next to the app and selects today's log file. Logs may include your username and hardware ID. Attach the file when reporting bugs on Discord.`"
+    },
+    {
+      "path": "about.openLogsFolderHint",
+      "text": "When reporting a bug on Discord, attach the latest log file from this folder.",
+      "dynamic": false,
+      "translated": null,
+      "start": 148648,
+      "end": 148727,
+      "source": "`When reporting a bug on Discord, attach the latest log file from this folder.`"
+    },
+    {
+      "path": "debug.livePosition",
+      "text": "Live Position",
+      "dynamic": false,
+      "translated": "实时位置",
+      "start": 148749,
+      "end": 148764,
+      "source": "`Live Position`"
+    },
+    {
+      "path": "debug.customTeleport",
+      "text": "Custom Teleport",
+      "dynamic": false,
+      "translated": "自定义传送",
+      "start": 148780,
+      "end": 148797,
+      "source": "`Custom Teleport`"
+    },
+    {
+      "path": "debug.teleport",
+      "text": "Teleport",
+      "dynamic": false,
+      "translated": "传送",
+      "start": 148807,
+      "end": 148817,
+      "source": "`Teleport`"
+    },
+    {
+      "path": "debug.debugInfo",
+      "text": "Debug Info",
+      "dynamic": false,
+      "translated": "调试信息",
+      "start": 148828,
+      "end": 148840,
+      "source": "`Debug Info`"
+    },
+    {
+      "path": "debug.refresh",
+      "text": "Refresh",
+      "dynamic": false,
+      "translated": "刷新",
+      "start": 148849,
+      "end": 148858,
+      "source": "`Refresh`"
+    },
+    {
+      "path": "dialogs.cancel",
+      "text": "Cancel",
+      "dynamic": false,
+      "translated": "取消",
+      "start": 148876,
+      "end": 148884,
+      "source": "`Cancel`"
+    },
+    {
+      "path": "dialogs.delete",
+      "text": "Delete",
+      "dynamic": false,
+      "translated": "删除",
+      "start": 148892,
+      "end": 148900,
+      "source": "`Delete`"
+    },
+    {
+      "path": "dialogs.confirm",
+      "text": "Confirm",
+      "dynamic": false,
+      "translated": "确认",
+      "start": 148909,
+      "end": 148918,
+      "source": "`Confirm`"
+    },
+    {
+      "path": "dialogs.save",
+      "text": "Save",
+      "dynamic": false,
+      "translated": "保存",
+      "start": 148924,
+      "end": 148930,
+      "source": "`Save`"
+    },
+    {
+      "path": "dialogs.ok",
+      "text": "OK",
+      "dynamic": false,
+      "translated": "确定",
+      "start": 148934,
+      "end": 148938,
+      "source": "`OK`"
+    },
+    {
+      "path": "dialogs.close",
+      "text": "Close",
+      "dynamic": false,
+      "translated": "关闭",
+      "start": 148945,
+      "end": 148952,
+      "source": "`Close`"
+    },
+    {
+      "path": "dialogs.personalFolder",
+      "text": "Your Personal folder:",
+      "dynamic": false,
+      "translated": "您的个人文件夹：",
+      "start": 148968,
+      "end": 148991,
+      "source": "`Your Personal folder:`"
+    },
+    {
+      "path": "table.number",
+      "text": "#",
+      "dynamic": false,
+      "translated": null,
+      "start": 149007,
+      "end": 149010,
+      "source": "`#`"
+    },
+    {
+      "path": "table.name",
+      "text": "Name",
+      "dynamic": false,
+      "translated": "名称",
+      "start": 149016,
+      "end": 149022,
+      "source": "`Name`"
+    },
+    {
+      "path": "table.map",
+      "text": "Map",
+      "dynamic": false,
+      "translated": "地图",
+      "start": 149027,
+      "end": 149032,
+      "source": "`Map`"
+    },
+    {
+      "path": "contextMenu.selectRow",
+      "text": "Select row #${e}",
+      "dynamic": true,
+      "translated": null,
+      "start": 149057,
+      "end": 149078,
+      "source": "e=>`Select row #${e}`"
+    },
+    {
+      "path": "contextMenu.teleportToPoint",
+      "text": "Teleport to this point",
+      "dynamic": false,
+      "translated": "传送到此点",
+      "start": 149095,
+      "end": 149119,
+      "source": "`Teleport to this point`"
+    },
+    {
+      "path": "contextMenu.updatePositionToCurrent",
+      "text": "Update Position to Current",
+      "dynamic": false,
+      "translated": "更新为当前位置",
+      "start": 149144,
+      "end": 149172,
+      "source": "`Update Position to Current`"
+    },
+    {
+      "path": "contextMenu.insertAfterHere",
+      "text": "Insert after here",
+      "dynamic": false,
+      "translated": "在此后插入",
+      "start": 149189,
+      "end": 149208,
+      "source": "`Insert after here`"
+    },
+    {
+      "path": "contextMenu.moveUp",
+      "text": "Move up",
+      "dynamic": false,
+      "translated": "上移",
+      "start": 149216,
+      "end": 149225,
+      "source": "`Move up`"
+    },
+    {
+      "path": "contextMenu.moveDown",
+      "text": "Move down",
+      "dynamic": false,
+      "translated": "下移",
+      "start": 149235,
+      "end": 149246,
+      "source": "`Move down`"
+    },
+    {
+      "path": "contextMenu.renameLocation",
+      "text": "Rename location",
+      "dynamic": false,
+      "translated": "重命名位置",
+      "start": 149262,
+      "end": 149279,
+      "source": "`Rename location`"
+    },
+    {
+      "path": "contextMenu.clearCoordinates",
+      "text": "Clear coordinates",
+      "dynamic": false,
+      "translated": "清除坐标",
+      "start": 149297,
+      "end": 149316,
+      "source": "`Clear coordinates`"
+    },
+    {
+      "path": "contextMenu.openFileLocation",
+      "text": "Open file location",
+      "dynamic": false,
+      "translated": null,
+      "start": 149334,
+      "end": 149354,
+      "source": "`Open file location`"
+    },
+    {
+      "path": "contextMenu.openFolder",
+      "text": "Open folder",
+      "dynamic": false,
+      "translated": null,
+      "start": 149366,
+      "end": 149379,
+      "source": "`Open folder`"
+    },
+    {
+      "path": "contextMenu.rename",
+      "text": "Rename",
+      "dynamic": false,
+      "translated": "重命名",
+      "start": 149387,
+      "end": 149395,
+      "source": "`Rename`"
+    }
+  ],
+  "renderStrings": [
+    {
+      "property": "children",
+      "text": "UI error",
+      "dynamic": false,
+      "start": 107554,
+      "end": 107564,
+      "source": "`UI error`"
+    },
+    {
+      "property": "children",
+      "text": "Restart the trainer. Your settings and maps were not changed by this UI error.",
+      "dynamic": false,
+      "start": 107610,
+      "end": 107690,
+      "source": "`Restart the trainer. Your settings and maps were not changed by this UI error.`"
+    },
+    {
+      "property": "children",
+      "text": "X",
+      "dynamic": false,
+      "start": 394036,
+      "end": 394039,
+      "source": "`X`"
+    },
+    {
+      "property": "children",
+      "text": "Y",
+      "dynamic": false,
+      "start": 394190,
+      "end": 394193,
+      "source": "`Y`"
+    },
+    {
+      "property": "children",
+      "text": "Z",
+      "dynamic": false,
+      "start": 394344,
+      "end": 394347,
+      "source": "`Z`"
+    },
+    {
+      "property": "children",
+      "text": "Name",
+      "dynamic": false,
+      "start": 473037,
+      "end": 473043,
+      "source": "`Name`"
+    },
+    {
+      "property": "children",
+      "text": "Map",
+      "dynamic": false,
+      "start": 473092,
+      "end": 473097,
+      "source": "`Map`"
+    },
+    {
+      "property": "children",
+      "text": "X",
+      "dynamic": false,
+      "start": 473196,
+      "end": 473199,
+      "source": "`X`"
+    },
+    {
+      "property": "children",
+      "text": "Y",
+      "dynamic": false,
+      "start": 473253,
+      "end": 473256,
+      "source": "`Y`"
+    },
+    {
+      "property": "children",
+      "text": "Z",
+      "dynamic": false,
+      "start": 473310,
+      "end": 473313,
+      "source": "`Z`"
+    },
+    {
+      "property": "children",
+      "text": "Close",
+      "dynamic": false,
+      "start": 484525,
+      "end": 484532,
+      "source": "`Close`"
+    },
+    {
+      "property": "children",
+      "text": "Close",
+      "dynamic": false,
+      "start": 484993,
+      "end": 485000,
+      "source": "`Close`"
+    },
+    {
+      "property": "aria-label",
+      "text": "${Z.hotkeys.clickToBind}: ${e.actionName}",
+      "dynamic": true,
+      "start": 689604,
+      "end": 689647,
+      "source": "`${Z.hotkeys.clickToBind}: ${e.actionName}`"
+    },
+    {
+      "property": "children",
+      "text": ".${sW}{scrollbar-width:none}.${sW}::-webkit-scrollbar{display:none}",
+      "dynamic": true,
+      "start": 707177,
+      "end": 707246,
+      "source": "`.${sW}{scrollbar-width:none}.${sW}::-webkit-scrollbar{display:none}`"
+    }
+  ],
+  "renderExpressions": [
+    {
+      "property": "children",
+      "source": "(0,Y.jsxs)(`div`,{className:`mx-auto flex max-w-lg flex-col gap-3`,children:[t?(0,Y.jsxs)(`section`,{className:`misc-card border-kx-azure/30 space-y-2`,children:[(0,Y.jsx)(`div`,{className:`misc-card-header text-kx-azure`,children:Z.shell.companionOnlyHint}),(0,Y.jsx)(`p`,{className:`text-kx-cool-grey text-sm leading-relaxed`,children:Z.shell.companionOnlyDescription}),(0,Y.jsxs)(ME,{className:`w-full gap-2`,type:`button`,variant:`secondary`,onClick:()=>x(u.TOGGLE_MINI_MODE),children:[(0,Y.jsx)(Uf,{className:`size-4`}),Z.shell.expandToCompanion]})]}):null,(0,Y.jsxs)(`section`,{className:`misc-card space-y-2`,children:[(0,Y.jsx)(`div`,{className:`misc-card-header`,children:Z.about.about}),(0,Y.jsx)(`p`,{className:`text-kx-alice-blue text-lg font-semibold`,children:n?.appName??`KX Trainer Pro`}),(0,Y.jsx)(`p`,{className:`text-kx-cool-grey text-sm`,children:Z.about.version(n?.version??e?.version??`...`)}),n?.copyright?(0,Y.jsx)(`p`,{className:`text-kx-cool-grey text-sm`,children:n.copyright}):null]}),(0,Y.jsx)(fU,{}),(0,Y.jsxs)(`section`,{className:`misc-card border-kx-warning/30 space-y-3`,children:[(0,Y.jsx)(`div`,{className:`misc-card-header text-kx-warning`,children:Z.about.notices}),(0,Y.jsxs)(`div`,{className:`space-y-2`,children:[(0,Y.jsx)(`p`,{className:`text-kx-warning/80 text-xs font-semibold tracking-wide uppercase`,children:Z.about.disclaimerTitle}),(0,Y.jsx)(`p`,{className:`text-kx-alice-blue text-sm leading-relaxed`,children:Z.about.disclaimer})]}),n?.teleportNotice?(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(`div`,{className:`h-px bg-white/5`}),(0,Y.jsxs)(`div`,{className:`space-y-2`,children:[(0,Y.jsx)(`p`,{className:`text-kx-warning/80 text-xs font-semibold tracking-wide uppercase`,children:Z.about.teleportNotice}),(0,Y.jsx)(`p`,{className:`text-kx-alice-blue text-sm leading-relaxed`,children:n.teleportNotice})]})]}):null]}),(0,Y.jsxs)(`section`,{className:`misc-card space-y-3`,children:[(0,Y.jsx)(`div`,{className:`misc-card-header`,children:Z.about.support}),(0,Y.jsx)(`p`,{className:`text-kx-cool-grey text-sm leading-relaxed`,children:Z.about.openLogsFolderHint}),(0,Y.jsxs)(ME,{className:`w-full gap-2`,type:`button`,variant:`secondary`,title:Z.about.openLogsFolderTooltip,onClick:()=>x(u.OPEN_LOGS_FOLDER),children:[(0,Y.jsx)(df,{className:`size-4`}),Z.about.openLogsFolder]})]}),(0,Y.jsxs)(`section`,{className:`misc-card space-y-3`,children:[(0,Y.jsx)(`div`,{className:`misc-card-header`,children:Z.about.links}),(0,Y.jsxs)(ME,{className:`w-full gap-2`,type:`button`,onClick:()=>x(u.OPEN_EXTERNAL_URL,{url:pU}),children:[(0,Y.jsx)(af,{className:`size-4`}),Z.about.joinDiscord]}),n?.websiteUrl?(0,Y.jsxs)(ME,{className:`w-full gap-2`,type:`button`,variant:`secondary`,onClick:()=>x(u.OPEN_EXTERNAL_URL,{url:n.websiteUrl}),children:[(0,Y.jsx)(af,{className:`size-4`}),Z.about.visitWebsite]}):null]})]})"
+    },
+    {
+      "property": "children",
+      "source": "[t?(0,Y.jsxs)(`section`,{className:`misc-card border-kx-azure/30 space-y-2`,children:[(0,Y.jsx)(`div`,{className:`misc-card-header text-kx-azure`,children:Z.shell.companionOnlyHint}),(0,Y.jsx)(`p`,{className:`text-kx-cool-grey text-sm leading-relaxed`,children:Z.shell.companionOnlyDescription}),(0,Y.jsxs)(ME,{className:`w-full gap-2`,type:`button`,variant:`secondary`,onClick:()=>x(u.TOGGLE_MINI_MODE),children:[(0,Y.jsx)(Uf,{className:`size-4`}),Z.shell.expandToCompanion]})]}):null,(0,Y.jsxs)(`section`,{className:`misc-card space-y-2`,children:[(0,Y.jsx)(`div`,{className:`misc-card-header`,children:Z.about.about}),(0,Y.jsx)(`p`,{className:`text-kx-alice-blue text-lg font-semibold`,children:n?.appName??`KX Trainer Pro`}),(0,Y.jsx)(`p`,{className:`text-kx-cool-grey text-sm`,children:Z.about.version(n?.version??e?.version??`...`)}),n?.copyright?(0,Y.jsx)(`p`,{className:`text-kx-cool-grey text-sm`,children:n.copyright}):null]}),(0,Y.jsx)(fU,{}),(0,Y.jsxs)(`section`,{className:`misc-card border-kx-warning/30 space-y-3`,children:[(0,Y.jsx)(`div`,{className:`misc-card-header text-kx-warning`,children:Z.about.notices}),(0,Y.jsxs)(`div`,{className:`space-y-2`,children:[(0,Y.jsx)(`p`,{className:`text-kx-warning/80 text-xs font-semibold tracking-wide uppercase`,children:Z.about.disclaimerTitle}),(0,Y.jsx)(`p`,{className:`text-kx-alice-blue text-sm leading-relaxed`,children:Z.about.disclaimer})]}),n?.teleportNotice?(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(`div`,{className:`h-px bg-white/5`}),(0,Y.jsxs)(`div`,{className:`space-y-2`,children:[(0,Y.jsx)(`p`,{className:`text-kx-warning/80 text-xs font-semibold tracking-wide uppercase`,children:Z.about.teleportNotice}),(0,Y.jsx)(`p`,{className:`text-kx-alice-blue text-sm leading-relaxed`,children:n.teleportNotice})]})]}):null]}),(0,Y.jsxs)(`section`,{className:`misc-card space-y-3`,children:[(0,Y.jsx)(`div`,{className:`misc-card-header`,children:Z.about.support}),(0,Y.jsx)(`p`,{className:`text-kx-cool-grey text-sm leading-relaxed`,children:Z.about.openLogsFolderHint}),(0,Y.jsxs)(ME,{className:`w-full gap-2`,type:`button`,variant:`secondary`,title:Z.about.openLogsFolderTooltip,onClick:()=>x(u.OPEN_LOGS_FOLDER),children:[(0,Y.jsx)(df,{className:`size-4`}),Z.about.openLogsFolder]})]}),(0,Y.jsxs)(`section`,{className:`misc-card space-y-3`,children:[(0,Y.jsx)(`div`,{className:`misc-card-header`,children:Z.about.links}),(0,Y.jsxs)(ME,{className:`w-full gap-2`,type:`button`,onClick:()=>x(u.OPEN_EXTERNAL_URL,{url:pU}),children:[(0,Y.jsx)(af,{className:`size-4`}),Z.about.joinDiscord]}),n?.websiteUrl?(0,Y.jsxs)(ME,{className:`w-full gap-2`,type:`button`,variant:`secondary`,onClick:()=>x(u.OPEN_EXTERNAL_URL,{url:n.websiteUrl}),children:[(0,Y.jsx)(af,{className:`size-4`}),Z.about.visitWebsite]}):null]})]"
+    },
+    {
+      "property": "children",
+      "source": "[(0,Y.jsx)(`div`,{className:`misc-card-header text-kx-warning`,children:Z.about.notices}),(0,Y.jsxs)(`div`,{className:`space-y-2`,children:[(0,Y.jsx)(`p`,{className:`text-kx-warning/80 text-xs font-semibold tracking-wide uppercase`,children:Z.about.disclaimerTitle}),(0,Y.jsx)(`p`,{className:`text-kx-alice-blue text-sm leading-relaxed`,children:Z.about.disclaimer})]}),n?.teleportNotice?(0,Y.jsxs)(Y.Fragment,{children:[(0,Y.jsx)(`div`,{className:`h-px bg-white/5`}),(0,Y.jsxs)(`div`,{className:`space-y-2`,children:[(0,Y.jsx)(`p`,{className:`text-kx-warning/80 text-xs font-semibold tracking-wide uppercase`,children:Z.about.teleportNotice}),(0,Y.jsx)(`p`,{className:`text-kx-alice-blue text-sm leading-relaxed`,children:n.teleportNotice})]})]}):null]"
+    },
+    {
+      "property": "children",
+      "source": "[(0,Y.jsx)(`div`,{className:`h-px bg-white/5`}),(0,Y.jsxs)(`div`,{className:`space-y-2`,children:[(0,Y.jsx)(`p`,{className:`text-kx-warning/80 text-xs font-semibold tracking-wide uppercase`,children:Z.about.teleportNotice}),(0,Y.jsx)(`p`,{className:`text-kx-alice-blue text-sm leading-relaxed`,children:n.teleportNotice})]})]"
+    },
+    {
+      "property": "children",
+      "source": "[(0,Y.jsx)(`p`,{className:`text-kx-warning/80 text-xs font-semibold tracking-wide uppercase`,children:Z.about.teleportNotice}),(0,Y.jsx)(`p`,{className:`text-kx-alice-blue text-sm leading-relaxed`,children:n.teleportNotice})]"
+    },
+    {
+      "property": "children",
+      "source": "Z.about.teleportNotice"
+    },
+    {
+      "property": "children",
+      "source": "n.teleportNotice"
+    },
+    {
+      "property": "children",
+      "source": "e.map((e,a)=>{let o=yU[e.state]||`Normal`,s=o===`Unbound`,c=o===`Binding`,l=s?Z.hotkeys.unbound:e.keyDisplay;return(0,Y.jsxs)(Bk,{ref:e=>{e?r.current.set(a,e):r.current.delete(a)},className:X(`group teleport-row`,n===a&&`selected`,c&&`bg-kx-blue/30`),children:[(0,Y.jsx)(Hk,{className:X(t&&`max-w-[9rem] truncate text-xs`),title:t?e.description:void 0,children:e.actionName}),(0,Y.jsx)(Hk,{className:X(t&&`text-xs`,s&&`text-kx-cool-grey`),children:(0,Y.jsxs)(`button`,{type:`button`,className:`inline-flex w-full cursor-pointer items-center gap-2 text-left`,\"aria-label\":`${Z.hotkeys.clickToBind}: ${e.actionName}`,onClick:()=>i(a),children:[s?(0,Y.jsx)(`span`,{className:`bg-kx-xiketic/60 text-kx-cool-grey rounded-full border border-white/10 px-2 py-0.5 text-[11px] font-medium not-italic`,children:Z.hotkeys.unbound}):(0,Y.jsx)(`span`,{children:l}),(0,Y.jsx)(qf,{className:`text-kx-cool-grey h-3 w-3 shrink-0 opacity-0 transition-opacity group-hover:opacity-100`})]})}),t?null:(0,Y.jsx)(Hk,{className:`text-left`,children:e.description})]},e.actionId||`${e.actionName}-${a}`)})"
+    },
+    {
+      "property": "children",
+      "source": "[(0,Y.jsx)(Hk,{className:X(t&&`max-w-[9rem] truncate text-xs`),title:t?e.description:void 0,children:e.actionName}),(0,Y.jsx)(Hk,{className:X(t&&`text-xs`,s&&`text-kx-cool-grey`),children:(0,Y.jsxs)(`button`,{type:`button`,className:`inline-flex w-full cursor-pointer items-center gap-2 text-left`,\"aria-label\":`${Z.hotkeys.clickToBind}: ${e.actionName}`,onClick:()=>i(a),children:[s?(0,Y.jsx)(`span`,{className:`bg-kx-xiketic/60 text-kx-cool-grey rounded-full border border-white/10 px-2 py-0.5 text-[11px] font-medium not-italic`,children:Z.hotkeys.unbound}):(0,Y.jsx)(`span`,{children:l}),(0,Y.jsx)(qf,{className:`text-kx-cool-grey h-3 w-3 shrink-0 opacity-0 transition-opacity group-hover:opacity-100`})]})}),t?null:(0,Y.jsx)(Hk,{className:`text-left`,children:e.description})]"
+    },
+    {
+      "property": "title",
+      "source": "t?e.description:void 0"
+    },
+    {
+      "property": "children",
+      "source": "e.actionName"
+    },
+    {
+      "property": "children",
+      "source": "(0,Y.jsxs)(`button`,{type:`button`,className:`inline-flex w-full cursor-pointer items-center gap-2 text-left`,\"aria-label\":`${Z.hotkeys.clickToBind}: ${e.actionName}`,onClick:()=>i(a),children:[s?(0,Y.jsx)(`span`,{className:`bg-kx-xiketic/60 text-kx-cool-grey rounded-full border border-white/10 px-2 py-0.5 text-[11px] font-medium not-italic`,children:Z.hotkeys.unbound}):(0,Y.jsx)(`span`,{children:l}),(0,Y.jsx)(qf,{className:`text-kx-cool-grey h-3 w-3 shrink-0 opacity-0 transition-opacity group-hover:opacity-100`})]})"
+    },
+    {
+      "property": "children",
+      "source": "e.description"
+    },
+    {
+      "property": "children",
+      "source": "(0,Y.jsxs)(Lk,{children:[(0,Y.jsx)(Rk,{children:(0,Y.jsxs)(Bk,{className:`hover:bg-transparent`,children:[(0,Y.jsx)(Vk,{className:e?`text-xs`:void 0,children:Z.hotkeys.action}),(0,Y.jsx)(Vk,{className:e?`text-xs`:void 0,children:Z.hotkeys.binding}),e?null:(0,Y.jsx)(Vk,{className:`text-left`,children:Z.hotkeys.description})]})}),(0,Y.jsx)(zk,{children:(0,Y.jsx)(bU,{rows:a,miniMode:e,selectedIndex:o,rowRefs:r,onStartBinding:e=>t(f.BIND_HOTKEY,{index:e})})})]})"
+    },
+    {
+      "property": "children",
+      "source": "[(0,Y.jsx)(Rk,{children:(0,Y.jsxs)(Bk,{className:`hover:bg-transparent`,children:[(0,Y.jsx)(Vk,{className:e?`text-xs`:void 0,children:Z.hotkeys.action}),(0,Y.jsx)(Vk,{className:e?`text-xs`:void 0,children:Z.hotkeys.binding}),e?null:(0,Y.jsx)(Vk,{className:`text-left`,children:Z.hotkeys.description})]})}),(0,Y.jsx)(zk,{children:(0,Y.jsx)(bU,{rows:a,miniMode:e,selectedIndex:o,rowRefs:r,onStartBinding:e=>t(f.BIND_HOTKEY,{index:e})})})]"
+    },
+    {
+      "property": "children",
+      "source": "(0,Y.jsxs)(Bk,{className:`hover:bg-transparent`,children:[(0,Y.jsx)(Vk,{className:e?`text-xs`:void 0,children:Z.hotkeys.action}),(0,Y.jsx)(Vk,{className:e?`text-xs`:void 0,children:Z.hotkeys.binding}),e?null:(0,Y.jsx)(Vk,{className:`text-left`,children:Z.hotkeys.description})]})"
+    },
+    {
+      "property": "children",
+      "source": "[(0,Y.jsx)(Vk,{className:e?`text-xs`:void 0,children:Z.hotkeys.action}),(0,Y.jsx)(Vk,{className:e?`text-xs`:void 0,children:Z.hotkeys.binding}),e?null:(0,Y.jsx)(Vk,{className:`text-left`,children:Z.hotkeys.description})]"
+    },
+    {
+      "property": "children",
+      "source": "Z.hotkeys.description"
+    },
+    {
+      "property": "children",
+      "source": "[(0,Y.jsxs)(`div`,{className:X(e?`space-y-2`:`space-y-2.5`,e?`px-0 py-0`:`px-3 py-2.5`),children:[e?null:(0,Y.jsx)(`p`,{className:`text-kx-cool-grey/70 text-[11px] font-semibold tracking-[0.18em] uppercase`,children:Z.shell.activeProfile}),(0,Y.jsxs)(AW,{value:E??``,onValueChange:e=>{e&&C(e)},children:[(0,Y.jsx)(MW,{className:`w-full`,size:e?`sm`:`default`,children:(0,Y.jsx)(jW,{placeholder:Z.profiles.selectProfile,children:E?RW(D):i.length?Z.profiles.selectProfile:Z.profiles.noProfiles})}),(0,Y.jsx)(NW,{children:i.map(e=>(0,Y.jsx)(PW,{value:e.fullPath,children:(0,Y.jsxs)(`span`,{className:`flex items-center gap-2`,children:[(0,Y.jsx)(lf,{className:`text-kx-azure h-3.5 w-3.5`}),RW(e.name),e.name.toLowerCase()===`default.json`?(0,Y.jsx)(`span`,{className:`text-kx-warning text-[10px]`,children:Z.profiles.builtIn}):null]})},e.fullPath))})]}),(0,Y.jsxs)(`div`,{className:`space-y-1.5`,children:[(0,Y.jsxs)(ME,{type:`button`,size:`sm`,variant:`secondary`,className:`h-8 w-full gap-1.5`,disabled:!O,title:Z.profiles.saveProfileTitle,onClick:()=>E&&t(p.SAVE,{path:E}),children:[(0,Y.jsx)(lp,{className:`h-3.5 w-3.5 shrink-0`}),(0,Y.jsx)(`span`,{className:`text-xs`,children:Z.profiles.save})]}),(0,Y.jsxs)(`div`,{className:`flex gap-1.5`,children:[(0,Y.jsxs)(ME,{type:`button`,size:`sm`,variant:`secondary`,className:`h-8 min-w-0 flex-1 gap-1 px-2`,title:Z.profiles.newProfileTitle,onClick:()=>m(!0),children:[(0,Y.jsx)($f,{className:`h-3.5 w-3.5 shrink-0`}),(0,Y.jsx)(`span`,{className:`text-xs`,children:Z.profiles.new})]}),(0,Y.jsxs)(ME,{type:`button`,size:`sm`,variant:`secondary`,className:`h-8 min-w-0 flex-1 gap-1 px-2`,disabled:!O,title:Z.profiles.resetProfile,onClick:()=>v(!0),children:[(0,Y.jsx)(sp,{className:`h-3.5 w-3.5 shrink-0`}),(0,Y.jsx)(`span`,{className:`text-xs`,children:Z.profiles.reset})]}),(0,Y.jsx)(ME,{type:`button`,size:`icon`,variant:`secondary`,className:`shrink-0`,title:Z.profiles.openProfilesFolder,onClick:()=>t(p.OPEN_FOLDER),children:(0,Y.jsx)(hf,{className:`h-3.5 w-3.5`})}),(0,Y.jsx)(ME,{type:`button`,size:`icon`,variant:`destructive`,className:X(`shrink-0`,(!O||k)&&`opacity-50`),disabled:!O||k,title:Z.profiles.deleteProfile,onClick:()=>g(!0),children:(0,Y.jsx)(Cp,{className:`h-3.5 w-3.5`})})]})]})]}),(0,Y.jsx)(xj,{open:f,onOpenChange:m,title:Z.profiles.newProfileTitle,label:Z.profiles.nameLabel,value:u,onValueChange:d,confirmLabel:Z.profiles.create,confirmDisabled:!u.trim(),onConfirm:w}),(0,Y.jsx)(bj,{open:_,onOpenChange:v,title:Z.profiles.resetProfileTitle,description:Z.profiles.resetProfileDescription(RW(D)),confirmLabel:Z.profiles.reset,onConfirm:()=>E&&t(p.RESET_TO_DEFAULTS,{path:E})}),(0,Y.jsx)(yj,{open:h,onOpenChange:g,title:Z.profiles.deleteProfileTitle,description:Z.profiles.deleteProfileDescription(RW(D)),onConfirm:()=>E&&t(p.DELETE,{path:E})}),(0,Y.jsx)(bj,{open:y!==null,onOpenChange:()=>{},title:y?.title??``,description:y?.message??``,confirmLabel:y?.confirmLabel,onConfirm:()=>T(!0),onCancel:()=>T(!1)})]"
+    },
+    {
+      "property": "title",
+      "source": "y?.title??``"
+    },
+    {
+      "property": "children",
+      "source": "[(0,Y.jsxs)(`div`,{ref:d,className:X(`bg-kx-xiketic @container flex h-full min-h-0 flex-col`,r&&`compact-overlay`),children:[(0,Y.jsx)(_G,{connection:t,miniModeActive:r,onToggleMiniMode:()=>x(u.TOGGLE_MINI_MODE)}),(0,Y.jsxs)(`div`,{className:`flex min-h-0 flex-1`,children:[(0,Y.jsx)(VW,{activeTab:a,allowedTabs:m,connection:t,miniModeActive:r,username:e?.username,onTabChange:e=>o(e)}),(0,Y.jsxs)(`div`,{className:X(`relative flex min-h-0 min-w-0 flex-1 flex-col pb-10`,!r&&`@md:pb-0`),children:[(0,Y.jsx)(wU,{connection:t,className:`absolute inset-x-0 top-0 z-20`}),(0,Y.jsx)(HW,{activeTab:a,panels:{teleports:(0,Y.jsx)(QG,{gameReady:f}),cheats:(0,Y.jsx)(oO,{gameReady:f}),mapMaking:(0,Y.jsx)(rU,{gameReady:f}),hotkeys:(0,Y.jsx)(SU,{}),about:(0,Y.jsx)(gU,{}),debug:(0,Y.jsx)(_U,{})}})]})]}),(0,Y.jsx)(OU,{activeTab:a,allowedTabs:m,miniModeActive:r,onTabChange:e=>o(e)})]}),(0,Y.jsx)(hm,{position:`bottom-right`,offset:16,mobileOffset:72,richColors:!0,visibleToasts:3}),i?(0,Y.jsx)(Sj,{open:s,onOpenChange:c,title:i.title,message:i.message,personalMapsPath:i.personalMapsPath??void 0,primaryLabel:i.primaryLabel??void 0,secondaryActionLabel:i.secondaryActionLabel??void 0,onPrimary:()=>{x(u.INFO_DIALOG_DISMISSED,{id:i.id})},onSecondary:()=>{x(u.OPEN_PERSONAL_MAPS_FOLDER)}}):null]"
+    },
+    {
+      "property": "title",
+      "source": "i.title"
+    }
+  ],
+  "functions": [
+    {
+      "name": "al",
+      "source": "function al(){let e=window.kxShellReceive;window.kxShellReceive=(t,n,r)=>{t==null?$c(n,r):el(t,n,r),e(t,n,r);for(let e of Yc)e(t,n,r)}}"
+    },
+    {
+      "name": "aU",
+      "source": "function aU(e){if(!e)return`Start GW2. We connect when it runs.`;switch(e.state){case`WaitingForProcess`:return`Start GW2 first.`;case`WaitingForInGame`:case`ScanRetry`:return`Enter the game world first.`;case`ScanningMemory`:return`Connecting...`;case`SelectingProcess`:return`Choose a GW2 window in the dialog.`;case`Ready`:return e.message;default:return e.message}}"
+    },
+    {
+      "name": "oU",
+      "source": "function oU(e){if(!e)return{bannerClass:`game-connection-banner--waiting`,dotClass:`bg-red-500 text-red-500 status-dot-glowing-pulse`,label:`No GW2`,message:iU,blockedActionHint:aU(null)};let t=aU(e);switch(e.state){case`Ready`:return{bannerClass:`game-connection-banner--scanning`,dotClass:`bg-kx-success`,label:`Ready`,message:e.message,blockedActionHint:t};case`WaitingForInGame`:case`ScanRetry`:return{bannerClass:`game-connection-banner--scanning`,dotClass:`bg-amber-400 text-amber-400 status-dot-glowing`,label:`Enter game`,message:e.message,blockedActionHint:t};case`ScanningMemory`:return{bannerClass:`game-connection-banner--scanning`,dotClass:`bg-amber-400 text-amber-400 status-dot-glowing`,label:`Connecting`,message:e.message,blockedActionHint:t};case`SelectingProcess`:return{bannerClass:`game-connection-banner--scanning`,dotClass:`bg-amber-400 text-amber-400 status-dot-glowing`,label:`Choose GW2`,message:e.message,blockedActionHint:t};default:return{bannerClass:`game-connection-banner--waiting`,dotClass:`bg-red-500 text-red-500 status-dot-glowing-pulse`,label:`No GW2`,message:e.message,blockedActionHint:t}}}"
+    }
+  ]
+}

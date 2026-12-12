@@ -1,0 +1,17 @@
+{
+  "result": "passed",
+  "installerBytes": 1270272,
+  "installerSha256": "03a5a87c9f5834bf74861429dddfcfd8f8c935f1ef4429a7ac19093badb6a67b",
+  "frameworkDependentPayloadSha256": "de2082d311c21ed7d44ab9d59b2412df9ca23a0cc226a6512f76062baf367038",
+  "runtimeBootstrapSha256": "4de4b4a47b8076b3fd79953391dd197e7dc47a12e02e5de7b5688f7508c26625",
+  "runtime": ".NET 8 Windows Desktop Runtime (x64)",
+  "runtimeInstallerUrl": "https://aka.ms/dotnet/8.0/windowsdesktop-runtime-win-x64.exe",
+  "runtimeDetectedDuringBuildSelfTest": true,
+  "checks": [
+    "Single EXE package created",
+    "IExpress extracted both payload files",
+    "Bootstrap script ran from extracted package",
+    "Runtime detection uses dotnet --list-runtimes",
+    "Microsoft Authenticode signature is required before runtime installation"
+  ]
+}

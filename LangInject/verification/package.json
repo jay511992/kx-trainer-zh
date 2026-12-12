@@ -1,0 +1,9 @@
+{
+  "name": "kx-localization-verification",
+  "private": true,
+  "version": "4.3.1",
+  "devDependencies": {
+    "acorn": "^8.15.0",
+    "playwright": "^1.57.0"
+  }
+}

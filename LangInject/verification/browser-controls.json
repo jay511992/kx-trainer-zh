@@ -1,0 +1,200 @@
+[
+  {
+    "text": "就绪",
+    "ariaLabel": "就绪。已连接 GW2。",
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "窗口置顶",
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "迷你模式",
+    "ariaLabel": null,
+    "title": "切换为游戏内浮层",
+    "disabled": false
+  },
+  {
+    "text": "传送",
+    "ariaLabel": null,
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "地图制作",
+    "ariaLabel": null,
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "功能",
+    "ariaLabel": null,
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "热键",
+    "ariaLabel": null,
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "设置与关于",
+    "ariaLabel": null,
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "调试",
+    "ariaLabel": null,
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "MyProfile",
+    "ariaLabel": null,
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "保存",
+    "ariaLabel": null,
+    "title": "保存配置档",
+    "disabled": false
+  },
+  {
+    "text": "新建",
+    "ariaLabel": null,
+    "title": "新建配置档",
+    "disabled": false
+  },
+  {
+    "text": "重置",
+    "ariaLabel": null,
+    "title": "重置配置档",
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": null,
+    "title": "打开配置档文件夹",
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": null,
+    "title": "删除配置档",
+    "disabled": false
+  },
+  {
+    "text": "就绪",
+    "ariaLabel": "就绪。已连接 GW2。",
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "刷新传送包",
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "同步官方地图",
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "地图来源 (kxtools/kx-maps)",
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "查找当前地图传送包",
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "清除搜索",
+    "title": "清除搜索",
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "上一匹配",
+    "title": "上一匹配",
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "下一匹配",
+    "title": "下一匹配",
+    "disabled": false
+  },
+  {
+    "text": "传送",
+    "ariaLabel": null,
+    "title": "请先选择传送包",
+    "disabled": true
+  },
+  {
+    "text": "上一个",
+    "ariaLabel": null,
+    "title": "请先选择传送包",
+    "disabled": true
+  },
+  {
+    "text": "下一个",
+    "ariaLabel": null,
+    "title": "请先选择传送包",
+    "disabled": true
+  },
+  {
+    "text": "卸载",
+    "ariaLabel": null,
+    "title": null,
+    "disabled": true
+  },
+  {
+    "text": "自动传送",
+    "ariaLabel": null,
+    "title": "请先选择传送包",
+    "disabled": true
+  },
+  {
+    "text": "随机间隔",
+    "ariaLabel": null,
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "传送",
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "功能",
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "热键",
+    "title": null,
+    "disabled": false
+  },
+  {
+    "text": "",
+    "ariaLabel": "设置与关于",
+    "title": null,
+    "disabled": false
+  }
+]

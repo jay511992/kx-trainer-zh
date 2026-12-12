@@ -1,0 +1,24 @@
+{
+  "result": "passed",
+  "installerVersion": "4.3.1.0",
+  "targetRoot": "I:\\GuildWars2\\kx\u6C49\u5316\u63D2\u4EF6\\KXTrainerV2-Release-v4.3.1",
+  "checks": [
+    "Target version is 4.3.1",
+    "Embedded package installs successfully",
+    "Original Web UI backup matches source hashes",
+    "Installed localization is detected",
+    "Launcher decrypts Web JS successfully",
+    "Decrypted JS matches the build byte for byte"
+  ],
+  "installedFiles": [
+    "app\\wwwroot\\main-shell.html",
+    "app\\wwwroot\\assets\\main-shell-aleAq-qb.kxj",
+    "app\\wwwroot\\assets\\main-shell-Cqvy8Sw7.css",
+    "\u6C49\u5316\u8BF4\u660E.txt",
+    "\u6C49\u5316\u66F4\u65B0\u6307\u5357.md",
+    "I:\\GuildWars2\\kx\u6C49\u5316\u63D2\u4EF6\\KXTrainerV2-Release-v4.3.1\\\u6C49\u5316\u524DWeb\u754C\u9762-v4.3.1.zip"
+  ],
+  "embeddedPackSha256": "5891476f86a0314ffa10204c646e8cd2a6011ffa0141aca08dc1501923cce70e",
+  "localizedJsSha256": "21deb7ced1762a7d406f81d96ec8cfc88dcb4a7a4939f79ea8a714b386cc44e2",
+  "message": "\u5B89\u88C5\u5B8C\u6210\uFF0C\u5171 6 \u4E2A\u6587\u4EF6\u3002\u8BF7\u70B9\u51FB\u300C\u542F\u52A8\u6C49\u5316\u300D\u3002"
+}

@@ -1,0 +1,20 @@
+# Build artifacts
+_build/
+__pycache__/
+*.pyc
+
+# .NET
+bin/
+obj/
+.vs/
+
+# Node
+LangInject/verification/node_modules/
+
+# Local deploy target
+LangInject/kx_target.txt
+
+# Logs
+*.log
+LangInject/verification/node_modules/
+KXTrainerV2.LangInstaller.zip

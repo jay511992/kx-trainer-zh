@@ -1,0 +1,28 @@
+{
+  "result": "passed",
+  "wwwroot": "I:\\GuildWars2\\kx汉化插件\\汉化插件4.3.1\\LangInject\\wwwroot",
+  "checks": [
+    "Chinese language and title",
+    "Ready status is translated without changing the bridge enum",
+    "Hotkey actions, descriptions and binding hints are translated; key names are preserved",
+    "Hotkey button keeps the original bindHotkey command and numeric row index",
+    "New settings and multiline backend notices are translated",
+    "Profile reset dialogs translate text while preserving paths, request IDs and confirmation commands",
+    "New invisibility labels and Quick Spot controls are translated",
+    "Disconnected status and blocked action hints are translated",
+    "Parameterized connection messages are translated",
+    "Backend toast messages are translated without changing severity",
+    "Backend information dialogs and button labels are translated; file paths and dialog IDs are preserved",
+    "Compact overlay mode displays Chinese labels and keeps usable controls"
+  ],
+  "pageErrors": [],
+  "bridgeErrors": [],
+  "outgoingCommandTypes": [
+    "activeTabChanged",
+    "ready",
+    "bindHotkey",
+    "resetToDefaults",
+    "confirmResponse",
+    "infoDialogDismissed"
+  ]
+}
