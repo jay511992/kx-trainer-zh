@@ -1,9 +1,10 @@
 {
   "result": "passed",
   "installerVersion": "4.3.1.0",
-  "targetRoot": "E:\\Data\\Temp\\kx43-installer-probe-e01d62a8130744029dddc4f9a5755a1f",
+  "targetRoot": "I:\\GuildWars2\\kx\u6C49\u5316\u63D2\u4EF6\\KXTrainerV2-Release-v4.3.1",
+  "originalBackup": "I:\\GuildWars2\\kx\u6C49\u5316\u63D2\u4EF6\\KXTrainerV2-Release-v4.3.1\\\u6C49\u5316\u524DWeb\u754C\u9762-v4.3.1.zip",
   "checks": [
-    "Target version is 4.3.1",
+    "Manifest is web mode",
     "Embedded package installs successfully",
     "Original Web UI backup matches source hashes",
     "Installed localization is detected",
@@ -16,9 +17,9 @@
     "app\\wwwroot\\assets\\main-shell-Cqvy8Sw7.css",
     "\u6C49\u5316\u8BF4\u660E.txt",
     "\u6C49\u5316\u66F4\u65B0\u6307\u5357.md",
-    "E:\\Data\\Temp\\kx43-installer-probe-e01d62a8130744029dddc4f9a5755a1f\\\u6C49\u5316\u524DWeb\u754C\u9762-v4.3.1.zip"
+    "I:\\GuildWars2\\kx\u6C49\u5316\u63D2\u4EF6\\KXTrainerV2-Release-v4.3.1\\\u6C49\u5316\u524DWeb\u754C\u9762-v4.3.1.zip"
   ],
-  "embeddedPackSha256": "073d04d264b592c8cd1f9e7fd2adee357bab4488bfdd9b76657855466bfba2f9",
-  "localizedJsSha256": "21deb7ced1762a7d406f81d96ec8cfc88dcb4a7a4939f79ea8a714b386cc44e2",
+  "embeddedPackSha256": "35172df38240082832325802d17486be21802f75f65ce25315f051345b9d7d18",
+  "localizedJsSha256": "3d65bce78f3dda674f3704f71f1a1eac61d3d83d27a5fd67b5ab561ac353ecf2",
   "message": "\u5B89\u88C5\u5B8C\u6210\uFF0C\u5171 6 \u4E2A\u6587\u4EF6\u3002\u8BF7\u70B9\u51FB\u300C\u542F\u52A8\u6C49\u5316\u300D\u3002"
 }

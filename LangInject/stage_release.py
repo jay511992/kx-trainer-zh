@@ -77,8 +77,8 @@ def main() -> int:
     original_wwwroot_sha256["main-shell.html"] = hashlib.sha256(original_html_backup.read_bytes()).hexdigest()
 
     manifest = {
-        "version": "4.3.1",
-        "target_version": "4.3.1",
+        "version": "universal-web",
+        "target_version": "any",
         "mode": "web",
         "shell_js": web_shell_kxj_path(WWWROOT).with_suffix(".js").name,
         "original_wwwroot_sha256": original_wwwroot_sha256,

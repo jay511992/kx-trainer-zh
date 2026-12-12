@@ -89,7 +89,9 @@ internal static class LangLaunchService
     {
         try
         {
-            return File.ReadAllText(jsPath).StartsWith("/* KX zh-CN 4.3.1 */", StringComparison.Ordinal);
+            var text = File.ReadAllText(jsPath);
+            return text.Contains("window.__KX_ZH=", StringComparison.Ordinal)
+                || text.Contains("function kxZh(", StringComparison.Ordinal);
         }
         catch
         {

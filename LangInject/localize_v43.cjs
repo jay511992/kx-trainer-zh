@@ -6,7 +6,7 @@ const acorn = require('./verification/node_modules/acorn');
 const [sourcePath, translationsPath, runtimePath] = process.argv.slice(2);
 if (!sourcePath || !translationsPath || !runtimePath) throw new Error('Expected JS, Web translations, and runtime translations paths');
 const source = fs.readFileSync(sourcePath, 'utf8');
-if (source.includes('/* KX zh-CN 4.3.1 */')) throw new Error('Use the clean vendor bundle as input');
+if (source.includes('/* KX zh-CN */')) throw new Error('Use the clean vendor bundle as input');
 const translations = JSON.parse(fs.readFileSync(translationsPath, 'utf8'));
 const contextPath = path.join(path.dirname(translationsPath), 'ui-v43-context.json');
 const contextTranslations = fs.existsSync(contextPath) ? JSON.parse(fs.readFileSync(contextPath, 'utf8')) : {};
@@ -166,7 +166,7 @@ const templates = Object.entries(runtimeTranslations).filter(([key, value]) => k
   const parts = key.split(/\$\{[^}]+\}/g);
   return ['^' + parts.map(escapeRegex).join('(.+?)') + '$', value];
 });
-const runtime = `/* KX zh-CN 4.3.1 */
+const runtime = `/* KX zh-CN */
 window.__KX_ZH=${JSON.stringify(runtimeTranslations)};
 var kxZhTemplates=${JSON.stringify(templates)}.map(function(p){return [new RegExp(p[0]),p[1]]});
 function kxZh(e){

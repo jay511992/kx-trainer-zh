@@ -31,12 +31,25 @@ if ($verifyOnly) {
         throw 'Invalid installer probe directory.'
     }
 
-    $releaseRoot = Join-Path (Split-Path -Parent (Split-Path -Parent $buildRoot)) 'KXTrainerV2-Release-v4.3.1\app'
     $originalWebBackup = Join-Path (Split-Path -Parent $buildRoot) '原版Web界面-v4.3.1.zip'
     New-Item -ItemType Directory -Path (Join-Path $probeRoot 'app') -Force | Out-Null
-    Copy-Item -LiteralPath (Join-Path $releaseRoot 'KXTrainerV2.exe') -Destination (Join-Path $probeRoot 'app\KXTrainerV2.exe')
-    Copy-Item -LiteralPath (Join-Path $releaseRoot 'KXTrainerV2.deps.json') -Destination (Join-Path $probeRoot 'app\KXTrainerV2.deps.json')
-    Expand-Archive -LiteralPath $originalWebBackup -DestinationPath $probeRoot
+    $depsSource = $null
+    $targetFile = Join-Path $buildRoot 'kx_target.txt'
+    if (Test-Path -LiteralPath $targetFile) {
+        $kxTarget = (Get-Content -LiteralPath $targetFile -TotalCount 1).Trim()
+        $candidate = Join-Path $kxTarget 'app\KXTrainerV2.deps.json'
+        if (Test-Path -LiteralPath $candidate) { $depsSource = $candidate }
+    }
+    if (-not $depsSource) {
+        $depsSource = Join-Path $env:TEMP ('kx43-deps-' + [guid]::NewGuid().ToString('N') + '.json')
+        @{ targets = @{ '.NETCoreApp,Version=v8.0/win-x64' = @{ 'KXTrainerV2/4.3.1' = @{} } } } |
+            ConvertTo-Json -Depth 6 | Set-Content -LiteralPath $depsSource -Encoding UTF8
+    }
+    Set-Content -LiteralPath (Join-Path $probeRoot 'app\KXTrainerV2.exe') -Value 'placeholder'
+    Copy-Item -LiteralPath $depsSource -Destination (Join-Path $probeRoot 'app\KXTrainerV2.deps.json')
+    if (Test-Path -LiteralPath $originalWebBackup) {
+        Expand-Archive -LiteralPath $originalWebBackup -DestinationPath $probeRoot
+    }
     $KxRoot = $probeRoot
 } else {
     $KxRoot = [System.IO.Path]::GetFullPath($KxRoot)

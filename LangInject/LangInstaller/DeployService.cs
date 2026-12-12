@@ -21,19 +21,13 @@ internal static class DeployService
     {
         if (string.IsNullOrWhiteSpace(kxRoot))
         {
-            return "请先选择 KX Trainer 4.3.1 目录。";
+            return "请先选择 KX Trainer 目录。";
         }
 
         var appDir = Path.Combine(kxRoot, "app");
         if (!File.Exists(Path.Combine(appDir, "KXTrainerV2.exe")))
         {
             return "未找到 app\\KXTrainerV2.exe，请选择 KX Trainer 解压后的根目录。";
-        }
-
-        var version = KxVersionHelper.TryReadVersion(appDir);
-        if (version != new Version(4, 3, 1))
-        {
-            return $"此汉化包适用于 KX Trainer 4.3.1。当前目录版本：{version?.ToString() ?? "无法识别"}。";
         }
 
         return null;
@@ -70,14 +64,12 @@ internal static class DeployService
 
             using var zip = new ZipArchive(stream, ZipArchiveMode.Read);
             var manifestEntry = zip.GetEntry("manifest.json")
-                ?? throw new InvalidDataException("汉化包缺少版本信息。");
+                ?? throw new InvalidDataException("汉化包缺少清单信息。");
             using var manifestStream = manifestEntry.Open();
             using var manifest = JsonDocument.Parse(manifestStream);
-            if (manifest.RootElement.GetProperty("target_version").GetString() != "4.3.1"
-                || manifest.RootElement.GetProperty("version").GetString() != "4.3.1"
-                || manifest.RootElement.GetProperty("mode").GetString() != "web")
+            if (manifest.RootElement.GetProperty("mode").GetString() != "web")
             {
-                throw new InvalidDataException("汉化包版本与 4.3.1 不匹配。");
+                throw new InvalidDataException("汉化包类型不受支持。");
             }
 
             var files = new List<(string RelativePath, string Destination, byte[] Bytes)>();
@@ -113,7 +105,7 @@ internal static class DeployService
                 files.Add((relative, destination, bytes));
             }
 
-            var webBackup = CreateWebBackup(kxRoot, manifest.RootElement.GetProperty("original_wwwroot_sha256"));
+            var webBackup = CreateWebBackup(kxRoot);
             foreach (var file in files)
             {
                 Directory.CreateDirectory(Path.GetDirectoryName(file.Destination)!);
@@ -159,31 +151,27 @@ internal static class DeployService
         return null;
     }
 
-    private static string CreateWebBackup(string kxRoot, JsonElement expectedHashes)
+    private static string CreateWebBackup(string kxRoot)
     {
-        var backup = Path.Combine(kxRoot, "汉化前Web界面-v4.3.1.zip");
+        var version = KxVersionHelper.TryReadVersion(Path.Combine(kxRoot, "app"));
+        var backup = Path.Combine(kxRoot,
+            version != null ? $"汉化前Web界面-v{version}.zip" : "汉化前Web界面.zip");
         var wwwroot = Path.Combine(kxRoot, "app", "wwwroot");
+
         if (File.Exists(backup))
         {
-            var existing = ReadWebBackup(backup);
-            if (existing.Count != expectedHashes.EnumerateObject().Count()
-                || expectedHashes.EnumerateObject().Any(pair => !existing.TryGetValue(pair.Name, out var hash)
-                    || !string.Equals(hash, pair.Value.GetString(), StringComparison.OrdinalIgnoreCase)))
+            try
             {
-                throw new InvalidDataException("现有原版界面备份与版本清单不符，请检查备份后再安装。");
+                ReadWebBackup(backup);
+                return backup;
             }
-
-            return backup;
+            catch
+            {
+                File.Delete(backup);
+            }
         }
 
         if (!Directory.Exists(wwwroot)) throw new DirectoryNotFoundException("未找到原版 Web 界面目录。");
-        var current = HashDirectory(wwwroot);
-        if (current.Count != expectedHashes.EnumerateObject().Count()
-            || expectedHashes.EnumerateObject().Any(pair => !current.TryGetValue(pair.Name, out var hash)
-                || !string.Equals(hash, pair.Value.GetString(), StringComparison.OrdinalIgnoreCase)))
-        {
-            throw new InvalidDataException("当前 Web 界面与 4.3.1 原版校验值不符，已停止安装以保留原文件。");
-        }
 
         using (var zip = ZipFile.Open(backup, ZipArchiveMode.Create))
         {
@@ -194,10 +182,11 @@ internal static class DeployService
             }
         }
 
-        var created = ReadWebBackup(backup);
-        if (created.Count != expectedHashes.EnumerateObject().Count()
-            || expectedHashes.EnumerateObject().Any(pair => !created.TryGetValue(pair.Name, out var hash)
-                || !string.Equals(hash, pair.Value.GetString(), StringComparison.OrdinalIgnoreCase)))
+        try
+        {
+            ReadWebBackup(backup);
+        }
+        catch
         {
             File.Delete(backup);
             throw new InvalidDataException("原版 Web 界面备份校验失败。");

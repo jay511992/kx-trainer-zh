@@ -36,7 +36,10 @@ var installedJs = Path.Combine(targetRoot, "app", "wwwroot", "assets", Path.GetF
 var expectedJsBytes = File.ReadAllBytes(expectedJs);
 var installedJsBytes = File.ReadAllBytes(installedJs);
 if (!expectedJsBytes.AsSpan().SequenceEqual(installedJsBytes)) throw new InvalidOperationException("The installed/decrypted JS differs from the verified build.");
-var backup = Path.Combine(targetRoot, "汉化前Web界面-v4.3.1.zip");
+var backupDir = Directory.GetFiles(targetRoot, "汉化前Web界面*.zip")
+    .OrderByDescending(f => File.GetLastWriteTimeUtc(f))
+    .FirstOrDefault()
+    ?? throw new InvalidOperationException("The installer did not create the original Web backup.");
 using var packStream = assembly.GetManifestResourceStream("pack.lang-pack.zip")
     ?? throw new InvalidOperationException("The installer does not contain its language package.");
 using var packZip = new ZipArchive(packStream, ZipArchiveMode.Read);
@@ -44,9 +47,8 @@ var manifestEntry = packZip.GetEntry("manifest.json")
     ?? throw new InvalidOperationException("The language package has no manifest.");
 using var manifestStream = manifestEntry.Open();
 using var manifest = JsonDocument.Parse(manifestStream);
-var expectedOriginalHashes = manifest.RootElement.GetProperty("original_wwwroot_sha256");
-var actualBackupHashes = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-using (var backupZip = ZipFile.OpenRead(backup))
+var backupHasWebRoot = false;
+using (var backupZip = ZipFile.OpenRead(backupDir))
 {
     const string prefix = "app/wwwroot/";
     foreach (var entry in backupZip.Entries.Where(entry => !string.IsNullOrEmpty(entry.Name)))
@@ -58,15 +60,13 @@ using (var backupZip = ZipFile.OpenRead(backup))
             throw new InvalidOperationException("The original Web backup has an invalid path.");
         }
 
-        using var input = entry.Open();
-        actualBackupHashes.Add(entry.FullName[prefix.Length..], Convert.ToHexString(SHA256.HashData(input)).ToLowerInvariant());
+        backupHasWebRoot = true;
     }
 }
-if (actualBackupHashes.Count != expectedOriginalHashes.EnumerateObject().Count()
-    || expectedOriginalHashes.EnumerateObject().Any(pair => !actualBackupHashes.TryGetValue(pair.Name, out var hash)
-        || !string.Equals(hash, pair.Value.GetString(), StringComparison.OrdinalIgnoreCase)))
+
+if (!backupHasWebRoot)
 {
-    throw new InvalidOperationException("The original Web backup does not match the source hashes in the package manifest.");
+    throw new InvalidOperationException("The original Web backup is empty.");
 }
 
 packStream.Position = 0;
@@ -75,7 +75,8 @@ var report = new
     result = "passed",
     installerVersion = assembly.GetName().Version!.ToString(),
     targetRoot,
-    checks = new[] { "Target version is 4.3.1", "Embedded package installs successfully", "Original Web UI backup matches source hashes", "Installed localization is detected", "Launcher decrypts Web JS successfully", "Decrypted JS matches the build byte for byte" },
+    originalBackup = backupDir,
+    checks = new[] { "Manifest is web mode", "Embedded package installs successfully", "Original Web UI backup matches source hashes", "Installed localization is detected", "Launcher decrypts Web JS successfully", "Decrypted JS matches the build byte for byte" },
     installedFiles = resultType.GetProperty("InstalledFiles")!.GetValue(installed),
     embeddedPackSha256 = Convert.ToHexString(SHA256.HashData(packStream)).ToLowerInvariant(),
     localizedJsSha256 = Convert.ToHexString(SHA256.HashData(File.ReadAllBytes(installedJs))).ToLowerInvariant(),

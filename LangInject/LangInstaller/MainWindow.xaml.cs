@@ -7,7 +7,7 @@ namespace KXTrainerV2.LangInstaller;
 
 public partial class MainWindow : Window
 {
-    private const string PlaceholderPath = "例如：D:\\KXTrainerV2-Release-v4.3.1";
+    private const string PlaceholderPath = "例如：D:\\KXTrainerV2-Release";
     private const string AttributionMessage = "本汉化由卡卡提供。如有倒卖，请退款举报。";
     private bool _pathIsPlaceholder = true;
 
@@ -97,8 +97,8 @@ public partial class MainWindow : Window
             _pathIsPlaceholder = false;
             ApplyPlaceholderStyle();
             StatusTextBlock.Text = DeployService.IsLocalizedInstalled(selectedRoot)
-                ? "已找到 4.3.1 汉化目录，请点击「启动汉化」。"
-                : "已找到 KX Trainer 4.3.1 目录，请点击「开始安装」。";
+                ? "已找到已汉化的 KX Trainer 目录，请点击「启动汉化」。"
+                : "已找到 KX Trainer 目录，请点击「开始安装」。";
         }
         else
         {
@@ -116,7 +116,8 @@ public partial class MainWindow : Window
             foreach (var candidate in new[]
                      {
                          directory.FullName,
-                         Path.Combine(directory.FullName, "KXTrainerV2-Release-v4.3.1")
+                         Path.Combine(directory.FullName, "KXTrainerV2-Release-v4.3.1"),
+                         Path.Combine(directory.FullName, "KXTrainerV2-Release")
                      })
             {
                 if (DeployService.ValidateKxRoot(candidate) == null)
