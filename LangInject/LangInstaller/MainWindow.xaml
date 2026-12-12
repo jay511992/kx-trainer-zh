@@ -1,7 +1,7 @@
 <Window x:Class="KXTrainerV2.LangInstaller.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="KX Trainer 4.3.0 汉化安装器_By:卡卡"
+        Title="KX Trainer 4.3.1 汉化安装器_By:卡卡"
         Width="440"
         Height="300"
         MinWidth="400"
@@ -21,7 +21,7 @@
             </Grid.RowDefinitions>
 
             <StackPanel Grid.Row="0" Margin="0,0,0,16">
-                <TextBlock Text="KX Trainer 4.3.0 汉化安装器"
+                <TextBlock Text="KX Trainer 4.3.1 汉化安装器"
                            FontSize="18"
                            FontWeight="SemiBold"
                            Foreground="#F0F4FA"/>
@@ -58,7 +58,7 @@
                                  Background="#1A2230"
                                  BorderBrush="#3A4658"
                                  CaretBrush="#F0F4FA"
-                                 Text="例如：D:\KXTrainerV2-Release-v4.3.0"
+                                 Text="例如：D:\KXTrainerV2-Release-v4.3.1"
                                  GotFocus="PathTextBox_GotFocus"
                                  LostFocus="PathTextBox_LostFocus"/>
                         <Button x:Name="BrowseButton"
